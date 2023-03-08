@@ -1,32 +1,46 @@
-Spin up an EC2 instance - you can use the default VPC (no need to create one) and also just name it <yourname>-redis
-Subnet Group
-Under Search for services, type in and then click ElastiCache.
-In the left-hand menu, click Subnet Groups.
-Delete the Subnet Groups (if there are any). 
-Click on the Create Subnet Group button. 
-Give the name myRedisSubnetGroup. 
-Give a description.
-For VPC, choose MyProdVPC.
-Select both the Private Subnets of your VPC in the section below. 
-Click on the Create button. 
-Security Group
-Navigate to EC2 Dashboard > Security Groups. 
-Create a new Security Group for Redis.
-Choose the VPC as the default VPC that shows up
-Give the name as Redissg<YourNameHere>
-In the Inbound Rules, 
-Specify Port as 6379 and source as the Security Group ID of your Public EC2 Instance. 
-Redis Cluster
-In the left-hand navigation menu of Elasticache Dashboard, click Redis.
-Click on the Create button. 
-For Name, provide myRedis<Yourname>
-Under Location, UNCheck Enable Multi-AZ.
-For Node type, choose cache.t2.micro, under Cluster Settings
-Number of replicas is 1. 
-Select the Subnet Group you created in the previous step.
-Hit Next
-Under advanced settings, For the Security Group, select the security group created in the previous step. Uncheck the Default security group if there is one
-Scroll down and hit next, and on the following page press the Create button. It will take 10-15 mins for cluster creation. 
+## IAM permissions
+
+Navigate to the IAM service and grant your user these permissions:
+
+
+<img width="1086" alt="Screen Shot 2023-03-08 at 9 46 12 AM" src="https://user-images.githubusercontent.com/25653204/223754524-80fa7b31-8d5d-4c05-ada7-5b6d71b28d3d.png">
+
+
+
+## EC2 Instance
+Now spin up an EC2 instance - you can use the default VPC (no need to create one) and also just name it <yourname>-redis-ec2
+
+We will use this EC2 instance to connect to Redis.
+
+
+## Subnet Group
+1. Under Search for services, type in and then click ElastiCache.
+1. In the left-hand menu, click Subnet Groups.
+1. Delete the Subnet Groups (if there are any). 
+1. Click on the Create Subnet Group button. 
+1. Give the name myRedisSubnetGroup. 
+1. Give a description.
+1. For VPC, choose MyProdVPC.
+1. Select both the Private Subnets of your VPC in the section below. 
+1. Click on the Create button. 
+1. Security Group
+1. Navigate to EC2 Dashboard > Security Groups. 
+1. Create a new Security Group for Redis.
+1. Choose the VPC as the default VPC that shows up
+1. Give the name as Redissg<YourNameHere>
+1. In the Inbound Rules, 
+1. Specify Port as 6379 and source as the Security Group ID of your Public EC2 Instance. 
+1. Redis Cluster
+1. In the left-hand navigation menu of Elasticache Dashboard, click Redis.
+1. Click on the Create button. 
+1. For Name, provide myRedis<Yourname>
+1. Under Location, UNCheck Enable Multi-AZ.
+1. For Node type, choose cache.t2.micro, under Cluster Settings
+1. Number of replicas is 1. 
+1. Select the Subnet Group you created in the previous step.
+1. Hit Next
+1. Under advanced settings, For the Security Group, select the security group created in the previous step. Uncheck the Default security group if there is one
+1. Scroll down and hit next, and on the following page press the Create button. It will take 10-15 mins for cluster creation. 
 
 Test Connectivity
 NOTE: Once the cluster is in Available state, pick the primary endpoint of your Redis Cluster and replace it in the highlighted part below.
