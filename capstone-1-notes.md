@@ -1,0 +1,4 @@
+- Do it all in EC2 first
+- Inside EC2 will have to do “aws configure” as well
+- For name of ECR repo, put in your group # - ie “my-first-ecr-repo-group1”
+- Please be consistent with names, and ensure they are unique
