@@ -19,6 +19,8 @@
  
 * The first thing you will need to do is containerize the application by using a Dockerfile.
 
+* The second thing you will need to do is create an API endpoint through API Gateway which calls an AWS lambda that will pull JSON data from an S3 bucket
+
 * Then, setup CI/CD with Codebuild + Codepipeline - upload the image to ECR, and set it up such that every time you update the github repository the Docker image is rebuilt and redeployed.
 
 * Redeployed where though?  Good question -  you will need to deploy your container to an orchestrator - you will use Fargate + EKS.  Set that up as well!
