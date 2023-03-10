@@ -33,7 +33,8 @@ _For high availability and disaster recovery, you will deploy our application to
 
 Notes:
 * For the React application, you will just have to update the endpoint on line 10 here: https://github.com/neerajk555/react-new-todo/blob/main/src/components/PersonList.js  and replace that endpoint with whatever is generated via AWS API gateway. 
-* You may run into some CORS issues but resolve by setting the appropriate headers 
+* You may run into some CORS issues but resolve by setting the appropriate headers.  Read below:
+
 
 Cross-Origin Resource Sharing (CORS) is a security feature that restricts the ability of web pages to make requests to resources located on a different domain. If you are getting CORS errors when trying to access an API hosted on Amazon API Gateway, you can try the following steps to fix the issue:
 
@@ -59,3 +60,41 @@ Save the changes.
 
 After completing these steps, the API should return the necessary CORS headers and allow CORS requests from the specified domain. Keep in mind that changes to the API may take a few minutes to propagate.
 Note: Make sure that your client-side code is correctly sending the "Origin" header with each request, as this header is used by the API to determine whether to allow the request.
+
+
+# A note on Terraform
+Once you create your Terraform files, note that it is possible to automate Terraform being applied via your CI/CD pipeline.
+
+Here is a sample buildspec.yaml file (for Codebuild that would install and run Terraform on the build machine:
+
+```
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      terraform: 1.1.0
+    commands:
+      - echo "Installing Terraform"
+      - curl -o terraform.zip https://releases.hashicorp.com/terraform/1.1.0/terraform_1.1.0_linux_amd64.zip
+      - unzip terraform.zip
+      - chmod +x terraform
+      - mv terraform /usr/local/bin/
+  build:
+    commands:
+      - echo "Building infrastructure with Terraform"
+      - cd terraform/
+      - terraform init
+      - terraform apply --auto-approve
+  post_build:
+    commands:
+      - echo "Build complete"
+
+```
+
+In this example, the install phase installs Terraform on the build server by downloading the latest version from the HashiCorp website, extracting it, and moving it to the /usr/local/bin/ directory. The build phase then uses Terraform to initialize the project and apply the infrastructure changes. Finally, the post_build phase is run after the build completes.
+
+To customize this example for your own use case, you will need to modify the Terraform commands in the build phase to match your own Terraform project directory structure and commands.
+
+
+
