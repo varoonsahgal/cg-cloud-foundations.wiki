@@ -1,3 +1,12 @@
+# Goals in order:
+
+1. 1. Finish ECS - get containers running susccesfullly on cloud
+1. 2. Get a terraform file for that - main.tf file
+1. 3. Try to get the same containers working in EKS
+1. 4. Once you do step 3 (manually), create a terraform file for the EKS flow
+1. 5. Automate the terraform apply via the buildspec.yaml file
+
+
 * In our capstone, we will bring together a lot of the concepts that we've explored thus far in the class.
 
 
