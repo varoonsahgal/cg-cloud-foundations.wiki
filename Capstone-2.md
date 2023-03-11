@@ -120,8 +120,8 @@ terraform {
 
 provider "aws" {
   region     = "us-west-2"
-  access_key = "AKIA6AK5B2HL3MORFM7X"
-  secret_key = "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"
+  access_key = "*****"
+  secret_key = "*****"
 }
 
 /* ------- S3 Bucket ------ */
