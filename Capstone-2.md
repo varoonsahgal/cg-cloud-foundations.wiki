@@ -576,9 +576,17 @@ resource "aws_security_group" "service_security_group" {
     cidr_blocks = ["0.0.0.0/0"]
   }
 }
-
-
-
 ```
+
+# EKS lab
+Note that in order to get an EKS up and running successfully you will likely have to grant your IAM user permissions for `iam:GetInstanceProfile` - so please go ahead and do that before following the guided instructions for EKS.
+
+If you don't do that you may run into this issue:
+
+
+<img width="1427" alt="Screen Shot 2023-03-12 at 1 25 47 PM" src="https://user-images.githubusercontent.com/25653204/224561640-3fd0d1e8-c2fa-4356-9944-7f7ad38106ca.png">
+
+
+
 
 
