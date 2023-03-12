@@ -586,7 +586,16 @@ If you don't do that you may run into this issue:
 
 <img width="1427" alt="Screen Shot 2023-03-12 at 1 25 47 PM" src="https://user-images.githubusercontent.com/25653204/224561640-3fd0d1e8-c2fa-4356-9944-7f7ad38106ca.png">
 
+Go to IAM -> Your user -> Add permisssions -> Add inline policy -> Choose IAM service -> Under Access Level -> Read -> Choose GetInstanceProfile -> Review Policy
 
 
+<img width="1258" alt="Screen Shot 2023-03-12 at 1 34 17 PM" src="https://user-images.githubusercontent.com/25653204/224562058-de8737d4-7211-40e0-851c-1bacebdef2b2.png">
+
+
+Under Resources -> Select "All resources" -> Create the policy and then attach it to your user:
+
+<img width="1339" alt="Screen Shot 2023-03-12 at 1 35 26 PM" src="https://user-images.githubusercontent.com/25653204/224562099-c85dfd38-16e5-4430-a32e-83cad8a13eff.png">
+
+Then, go ahead and run the `eksctl create cluster -f cluster.yaml` command.  Be sure to modify the cluster name to make it unique
 
 
