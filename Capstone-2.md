@@ -596,6 +596,8 @@ Under Resources -> Select "All resources" -> Create the policy and then attach i
 
 <img width="1339" alt="Screen Shot 2023-03-12 at 1 35 26 PM" src="https://user-images.githubusercontent.com/25653204/224562099-c85dfd38-16e5-4430-a32e-83cad8a13eff.png">
 
-Then, go ahead and run the `eksctl create cluster -f cluster.yaml` command.  Be sure to modify the cluster name to make it unique
+Then, go ahead and run the `eksctl create cluster -f cluster.yaml` command.  Be sure to modify the cluster name to make it unique, and be sure to only create resources in `us-west-2`.
+
+
 
 
