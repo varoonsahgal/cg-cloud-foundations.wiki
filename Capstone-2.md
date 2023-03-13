@@ -578,6 +578,8 @@ resource "aws_security_group" "service_security_group" {
 }
 ```
 
+Please check out https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1
+
 # EKS lab
 Note that in order to get an EKS up and running successfully you will likely have to grant your IAM user permissions for `iam:GetInstanceProfile` - so please go ahead and do that before following the guided instructions for EKS.
 
@@ -597,7 +599,6 @@ Under Resources -> Select "All resources" -> Create the policy and then attach i
 <img width="1339" alt="Screen Shot 2023-03-12 at 1 35 26 PM" src="https://user-images.githubusercontent.com/25653204/224562099-c85dfd38-16e5-4430-a32e-83cad8a13eff.png">
 
 Then, go ahead and run the `eksctl create cluster -f cluster.yaml` command.  Be sure to modify the cluster name to make it unique, and be sure to only create resources in `us-west-2`.
-
 
 
 
