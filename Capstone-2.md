@@ -1,3 +1,8 @@
+# Presentation guidelines
+
+Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
+
+
 # Goals in order:
 
 1. 1. Finish ECS - get containers running susccesfullly on cloud
