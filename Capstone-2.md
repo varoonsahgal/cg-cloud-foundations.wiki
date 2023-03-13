@@ -1,3 +1,7 @@
+# Goals for today
+Get secrets in Terraform to work.  Then, get EKS to work as part of a CI/CD pipeline.  Finally, create the Terraform file for EKS.
+
+
 # Presentation guidelines
 
 Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
