@@ -1,0 +1,19 @@
+1. Create a new group - something less than full administrator
+2. Add a NEW user to that group - give it a name like “yourfullname-pbtest” note down the login details of the user including the password
+3. Log in as that new user and see that you can access a bunch of services b/c of the permissions given by the group
+4. Log out of the new user and then back in with your normal user assigned to you.
+5. Add a permission boundary to the new user by navigating to the IAM user  steps to do that:
+
+Find your new  user on the left then:
+
+    1. Click the arrow next to Permissions boundary (not set) to expand it.
+    2. Click Set boundary.
+    3. In the Filter policies field, type "ec2".
+    4. Select AmazonEC2FullAccess.
+    5. Click Set boundary.
+
+
+6. Then login again as the new user you created
+7. Try to navigate to a service like S3 that you were able to access before - you will notice that you are no longer able to create a bucket!
+    1. Navigate to IAM and you will also see that you have no access to that service either!
+    2. So, the KEY takeaway here is that the permission boundary has effectively limited our access - even though we are part of a group with admin access, the permission boundary has limited that access
