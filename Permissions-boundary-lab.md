@@ -1,4 +1,4 @@
-1. Create a new group - something less than full administrator
+1. Navigate to IAM -> User Groups. Then, create a new group and give it a unique name like "Yourfullname-group".
 2. Add a NEW user to that group - give it a name like “yourfullname-pbtest” note down the login details of the user including the password
 3. Log in as that new user and see that you can access certain services because of the permissions given by the group
 4. Log out of the new user and then back in with your normal user assigned to you.
