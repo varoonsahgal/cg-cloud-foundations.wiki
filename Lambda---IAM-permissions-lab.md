@@ -7,7 +7,7 @@
     * Runtime: Python 3.7
 6. In Permissions, create a new role with basic Lambda permissions.
 7. Create the Lambda function.
-8. Copy and paste the Lambda function code here:
+8. Copy and paste the Lambda function code here - but modify the table name to something like `YourFullName-Table` :
 
 ```python
 import json
@@ -22,7 +22,7 @@ def lambda_handler(event, context):
     
     #create table
     table = dynamodb.create_table(
-        TableName='Courses',
+        TableName='ReplaceWithYourNameHere-Table',
         KeySchema=[
             {
                 'AttributeName': 'id',
@@ -58,8 +58,7 @@ def lambda_handler(event, context):
 
 
 
-9. Deploy the Lambda function.
-
+9. Deploy the Lambda function.  Note that deploy here does not actually execute the Lambda, but rather uploads/deploys it to the AWS servers.  When you create or update a Lambda function in AWS, the function is not automatically executed. Instead, you must explicitly trigger the function by invoking it with specific inputs - in the next step we will do just that with a test event!
 
 1. Click Test.
 2. Create an empty test event.  In other words, leave the JSON test event just an empty set of curly braces - “{ }”
