@@ -132,4 +132,3 @@ Then, click on the AMI ID and then the Launch instance from AMI button on the to
 
 But remember, we did NOT install Apache manually for this EC2 instance - the reason it came with the instance is because we created our very own AMI with Apache pre-installed.  Pretty cool right? 
 
-32. Go ahead and terminate all of your EC2 instances and deregister your AMI
