@@ -1,3 +1,4 @@
+1. Navigate to the AWS Console
 2. Navigate to AWS Lambda.
 3. Click Create function.
 4. Ensure that Author from scratch is selected.
@@ -6,7 +7,57 @@
     * Runtime: Python 3.7
 6. In Permissions, create a new role with basic Lambda permissions.
 7. Create the Lambda function.
-8. Copy and paste the Lambda function code from GitHub.
+8. Copy and paste the Lambda function code here:
+
+```python
+import json
+
+#AWS SDK for Python
+import boto3 
+
+#client for DynamoDB
+dynamodb = boto3.client('dynamodb')
+
+def lambda_handler(event, context):
+    
+    #create table
+    table = dynamodb.create_table(
+        TableName='Courses',
+        KeySchema=[
+            {
+                'AttributeName': 'id',
+                'KeyType': 'HASH'  # Partition key
+            },
+            {
+                'AttributeName': 'name',
+                'KeyType': 'RANGE'  # Sort key
+            }
+        ],
+        AttributeDefinitions=[
+            {
+                'AttributeName': 'id',
+                'AttributeType': 'N'
+            },
+            {
+                'AttributeName': 'name',
+                'AttributeType': 'S'
+            },
+
+        ],
+        ProvisionedThroughput={
+            'ReadCapacityUnits': 10,
+            'WriteCapacityUnits': 10
+        }
+    )
+    
+    return {
+        'statusCode': 200,
+        'body': json.dumps('Success')
+    }
+```
+
+
+
 9. Deploy the Lambda function.
 
 
@@ -39,4 +90,9 @@
 
 ￼
 23. Navigate back to your AWS Lambda and test the function again.
-24. Observe that the table was created successfully in Dynamodb this time around.  This is because the lambda now has the right permissions
+24. Observe that the table was created successfully in DynamoDB this time around.  This is because the lambda now has the right permissions
+
+You should see this success message:
+
+<img width="1261" alt="Screen Shot 2023-04-17 at 8 43 37 AM" src="https://user-images.githubusercontent.com/25653204/232487480-97c1f06b-3cb0-4b23-8abc-91ee838597cf.png">
+
