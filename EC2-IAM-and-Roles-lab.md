@@ -1,0 +1,5 @@
+- Inside an EC2 instance, do EC2 connect to connect to it
+- The nice thing is that it comes with the AWS CLI, for example, you can run: `aws iam list-users`
+- We could do something like aws configure and put in our details but that’s a really bad idea because it means that anyone in our account can then connect to that EC2 instance and retrieve the values of our credentials in our EC2 instance
+- As a rule of thumb never put in your IAM access key into an EC2 instance - 
+- What we can do instead is create a Role: go to IAM, create a role-> Add Permissions -> give it IAMReadOnlyAccess - then give it a name like “EC2IAMrole<yournamehere>”
