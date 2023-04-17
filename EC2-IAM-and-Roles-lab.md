@@ -31,10 +31,9 @@ Think - now that we have a role created what is the next step?  Well, we have to
 
 10. Then Modify the IAM Role by selecting the role you just created in the dropdown:
 
-<img width="1054" alt="Screen Shot 2023-02-25 at 7 42 59 PM" src="https://user-images.githubusercontent.com/25653204/232505527-22567343-3f6e-490c-902c-e3353fbe2d94.png">
+<img width="1533" alt="Screen Shot 2023-04-17 at 9 58 33 AM" src="https://user-images.githubusercontent.com/25653204/232506441-b20169ad-7e4d-4536-8d18-8ffd8227344d.png">
 
-11. Now, if you go inside the EC2 instance you should be able to run `aws iam list-users` to see the list of users.
 
-And roles are how you want to provide AWS credentials to our EC2 instances and the same goes for lambdas as well
+11. Now, if you go inside the EC2 instance you should be able to SUCCESSFULLY run `aws iam list-users` to see the list of users. So, roles are how you want to provide AWS credentials to our EC2 instances and the same goes for lambdas as well.  We will see another example of this with lambdas shortly!
 
 
