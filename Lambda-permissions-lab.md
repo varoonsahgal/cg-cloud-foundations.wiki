@@ -27,20 +27,16 @@
 
 <img width="1321" alt="Screen Shot 2023-04-17 at 8 20 30 AM" src="https://user-images.githubusercontent.com/25653204/232485922-d1f38525-a527-44d1-839b-aa0273bfdc2c.png">
 
-￼
 
-
-Then, click on Add Permissions->Attach Policies:
+21. Then, click on Add Permissions->Attach Policies:
 
 <img width="1072" alt="VaroonCreateDynamoDBTable-role-06knoegy" src="https://user-images.githubusercontent.com/25653204/232485950-e99f9eeb-c890-4bd7-a962-2c3fc8774cbc.png">
 
 
-Search for dynamodb, and then select the AmazonDBFullAccess Policy -> then click on “Add Permissions”:
+22. Search for dynamodb, and then select the AmazonDBFullAccess Policy -> then click on “Add Permissions”:
 
 <img width="1330" alt="Screen Shot 2023-04-17 at 8 28 29 AM" src="https://user-images.githubusercontent.com/25653204/232486001-74394989-3b92-4b3e-b655-d4515a69b2a9.png">
 
 ￼
-
-
-1. Navigate back to your AWS Lambda and test the function again.
-2. Observe that the table was created successfully in Dyanmodb this time around.  This is because the lambda now has the right permissions
+23. Navigate back to your AWS Lambda and test the function again.
+24. Observe that the table was created successfully in Dynamodb this time around.  This is because the lambda now has the right permissions
