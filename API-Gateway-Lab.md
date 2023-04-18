@@ -14,3 +14,5 @@ In the index.mjs on line 11 change the name of the table to something unique and
 - When creating the function create it in us-west-2 , and also give the function a unique name when creating via the CLI!
 
 - Name the APIGateway something unique as well
+
+- sometimes the region may change on you - be sure that you are always in the `us-west-2` region
