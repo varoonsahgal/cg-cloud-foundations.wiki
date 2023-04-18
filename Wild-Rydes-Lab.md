@@ -6,9 +6,13 @@ https://aws.amazon.com/getting-started/hands-on/build-serverless-web-app-lambda-
 
 Some notes:
 
-1.  If you run into issues ask your breakout room for help.  Be open to troubleshooting and fixing issues - that's when you really start learning!
+1. Please be sure to give unique names for all resources you create - this is because we are using a shared account, so we can not have 2 or more resources (like lambdas) with the same exact name - and the same goes for other AWS services.  You can do that by adding your name and/or initials to the different resources.  Please be sure to note down the names that you use and be consistent as well.
 
-2. Note that in order to get the map working in the last step you may have to make these modifications:
+2.  If you run into issues ask your breakout room for help.  Please be open to troubleshooting and fixing issues - that's when you really start learning!
+
+3.  Again, please be sure to do everything in the `us-west-2` region.
+
+4. Note that in order to get the map working in the last step you may have to make these modifications:
 
 Inside the ride.html  file 
 if you are using js.arcgis.com in your html - change the version from 4.3 to 4.6 and redeploy
