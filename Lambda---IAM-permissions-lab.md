@@ -1,4 +1,4 @@
-1. Navigate to the AWS Console
+1. Navigate to the AWS Console.  Please ensure that you are in the `us-west-2` region.
 2. Navigate to AWS Lambda.
 3. Click Create function.
 4. Ensure that Author from scratch is selected.
@@ -89,9 +89,15 @@ def lambda_handler(event, context):
 
 ￼
 23. Navigate back to your AWS Lambda and test the function again.
+
 24. Observe that the table was created successfully in DynamoDB this time around.  This is because the lambda now has the right permissions
 
 You should see this success message:
 
 <img width="1261" alt="Screen Shot 2023-04-17 at 8 43 37 AM" src="https://user-images.githubusercontent.com/25653204/232487480-97c1f06b-3cb0-4b23-8abc-91ee838597cf.png">
 
+Congrats!  Now you have seen how to assign IAM permissions to a lambda function!
+
+25.  You should also be able to navigate to the dynamoDB AWS service by searching for it up top in the AWS console.  Then, you should be able to see the table you just created by going to "Tables" on the left hand side:
+
+<img width="1593" alt="Screen Shot 2023-04-18 at 9 35 18 AM" src="https://user-images.githubusercontent.com/25653204/232794109-d765c6c2-d406-41c3-b4df-7c437e4a7814.png">
