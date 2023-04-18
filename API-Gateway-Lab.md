@@ -2,7 +2,7 @@ Execute the tutorial at:
 
 https://docs.aws.amazon.com/lambda/latest/dg/services-apigateway-tutorial.html
 
-Some considerations as other people run through the lab simulateneously:
+Some considerations as other people run through the lab simultaneously:
 
 - when creating an IAM policy, just create it with a unique name - ie add your initials to avoid conflicts
 
