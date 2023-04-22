@@ -1,3 +1,6 @@
+# Minikube startup
+Note that if this is your first time using Kubernetes on the VM, please run the command `minikube start` in order to start up Minikube, which is the software that we use to make it possible and easier to run Kubernetes locally within the virtual machines.
+
 # Kubernetes Create a Pod 
 
 The following is an example of a Pod which consists of a container running the image nginx:1.17.0 
