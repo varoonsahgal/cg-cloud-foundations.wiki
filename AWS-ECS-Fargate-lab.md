@@ -1,5 +1,5 @@
 # Overview
-We will take the Apache httpd Docker image and deploy it to the ECS.
+We will take the Apache httpd Docker image and deploy it to ECS.
 
 You can pull it to your VM if you don't already have it via `docker pull httpd`.  Then in the instructions below where we ask you to tag the image with the URI - use the httpd image you just pulled.
 
