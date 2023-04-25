@@ -1,0 +1,11 @@
+Execute this tutorial in your breakout rooms:
+
+https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds/1-rds
+
+Some notes:
+
+- For steps 2 and 3 (Launch an RDS instance + Access RDS from EC2)  - select one person in your breakout room to do this since we have rate limits that we hit when everyone (25 people in a class) try to create a RDS database simultaneously
+
+- Everyone should be able to do this step ("Access RDS from EC2") - since  https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds/4-rds - you should still have your EC2 instances from yesterday
+
+- Go ahead and do the optional sections as well
