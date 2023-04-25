@@ -8,4 +8,6 @@ Some notes:
 
 - Everyone should be able to do this step ("Access RDS from EC2") - since  https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds/4-rds - you should still have your EC2 instances from yesterday
 
+- Please be sure to keep all names unique - ie add your initials
+
 - Go ahead and do the optional sections as well
