@@ -6,7 +6,7 @@ Here we've compiled a handy guide/tutorial for Terraform.
 
 - This is what a provider looks like:
 
-```
+```terraform
 provider "aws" {
   region = "us-west-2"
 }
