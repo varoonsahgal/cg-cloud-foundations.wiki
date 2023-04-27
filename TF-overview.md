@@ -1,29 +1,44 @@
-Here we've compiled a handy guide/tutorial of various topics in the React JS library we think you should know before you start the React and Redux Fundamentals course.  Please be sure to read our [ES6 Study guide](https://github.com/varoonsahgal/react-fundamentals/blob/main/es6studyguide.md) before reading this guide.  This is by no means a comprehensive guide to React, but something that's meant to help you hit the ground running in our course.  Also, please read each section carefully - especially topics that may be new to you.
+Here we've compiled a handy guide/tutorial for Terraform.
 
-For in depth coverage, consult the [official site](https://reactjs.org/docs/getting-started.html), where you can find Getting Started Guides, Concept Guides, and the API docs.
 
-# Table of Contents
 
-1. [React Overview](#what-is-react)
-3. [Using JSX with React](#react-and-jsx)
-2. [Components in React Overview](#components-in-react)
-4. [Events in React](#event-handlers)
-5. [Understanding render()](#react---what-is-render)
-6. [Props in React](#react---props)
-7. [Constructors in React Components](#react-components---constructors)
-8. [Different ways to create a Component in React](#react---creating-a-component)
-9. [State in React](#react-state)
-10. [Presentational vs Container Components](#presentational-and-container-components)
-11. [Rendering a List of Components](#rendering-a-list-of-components)
-12. [React Hooks](#hooked-on-state)
+### Providers in Terraform
 
-### What is React?
+- This is what a provider looks like:
 
-- React is a JavaScript library for building user interfaces.
-- React is not a MVC framework - it's just the "V" in MVC - the View.  So, React is just a library for rendering your views, and is not a framework.
-- It popularized the idea of using declarative, functional programming to represent the UI
-- Whereas with a mess of jQuery code you have no idea what your app might look like at any given time, with React you can know *exactly* how your app should look given enough context about its data.
-- React allows you to define a top-level component, i.e. your `App`, which is composed of subcomponents with their own encapsulated logic.
+```
+provider "aws" {
+  region = "us-west-2"
+}
+```
+
+
+- A provider is a plugin that Terraform uses to interact with a specific external system, such as a specific cloud provider (like AWS) or an infrastructure service.
+- Terraform supports a wide range of providers for different services, including cloud providers like AWS, Azure, and Google Cloud Platform, as well as infrastructure services like Kubernetes, Docker, and MySQL.
+- Each provider has a unique name and is identified by its own namespace within Terraform.
+- Terraform has a registry of available providers that can be installed and used in your infrastructure code.
+- Providers are defined in a Terraform configuration file using the provider block, which specifies the provider name and any required configuration settings.
+- Providers typically expose resources that can be managed with Terraform, such as virtual machines, load balancers, or databases.
+- When you apply your Terraform code, Terraform communicates with the provider to create, update, or delete resources as needed to bring your infrastructure to the desired state.
+- Terraform can also support multiple providers in the same configuration, allowing you to manage resources across different systems and services with a single set of Terraform code.
+
+### Resources in Terraform
+
+
+Once the provider block is defined, you can use AWS resources in your Terraform code. For example, you could create an EC2 instance using the `aws_instance` resource:
+
+```
+resource "aws_instance" "example" {
+  ami           = "ami-0c55b159cbfafe1f0"
+  instance_type = "t2.micro"
+
+  tags = {
+    Name = "example-instance"
+  }
+}
+
+```
+
 
 ```
 TodoApp
