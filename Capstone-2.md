@@ -42,7 +42,7 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 * Finally you will utilize Terraform to manage our infrastructure.  
 
-_For high availability and disaster recovery, you will deploy our application to 2 AZ or regions.  We will also want our S3 buckets to live in 2 different regions/AZ as well.  _
+**For high availability and disaster recovery, you will deploy our application to 2 AZ or regions.  We will also want our S3 buckets to live in 2 different regions/AZ as well.**
 
 
 
