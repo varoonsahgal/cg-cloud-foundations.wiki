@@ -14,7 +14,30 @@ Make sure to provide unique name to every resource - feel free to edit the confi
 > Note that Node.js and Terraform should both come pre-installed in Cloud9 so you should not need to install these things (but just in case you do we left the instructions here)
 * Next, install nodejs on your cloud9 instance by running the following command:
 
-<!--- testing 123  -->
+<!--- 
+
+OLD INSTRUCTIONS FROM WHEN EC2 WAS THE SHARED DEV ENVIRONMENT
+
+* Create and launch an EC2 Instance with Amazon Linux 2 by adding SSH, HTTP and HTTPS to the security group. Don't forget to create and download the EC2 key pair that helps to connect via the SSH
+* SSH to the EC2 instance
+* On your EC2 instance, install git by running the following commands:
+```
+sudo yum update -y
+sudo yum install git -y
+git version
+```
+
+
+
+* Next, install docker on your EC2 instance by running the following command:
+```
+sudo yum update -y
+sudo amazon-linux-extras install docker
+sudo service docker start
+sudo usermod -a -G docker ec2-user
+```
+
+  -->
 
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
