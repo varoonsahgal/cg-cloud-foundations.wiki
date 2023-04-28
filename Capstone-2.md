@@ -1,6 +1,3 @@
-# Goals for today
-Get secrets in Terraform to work.  Then, get EKS to work as part of a CI/CD pipeline.  Finally, create the Terraform file for EKS.
-
 
 # Presentation guidelines
 
@@ -9,15 +6,15 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 # Goals in order:
 
-1. 1. Finish ECS - get containers running susccesfullly on cloud
+1. 1. Finish ECS - get containers running successfully on cloud
 1. 2. Get a terraform file for that - main.tf file
-1. 3. Try to get the same containers working in EKS
-1. 4. Once you do step 3 (manually), create a terraform file for the EKS flow
-1. 5. Automate the terraform apply via the buildspec.yaml file
+1. 3. Get secrets in Terraform to work.
+1. 4. Try to get the same containers working in EKS
+1. 5. Once you do step 4 (manually through the console), create a terraform file for the EKS flow
+1. 6. Automate the terraform apply via the buildspec.yaml file
 
 
 * In our capstone, we will bring together a lot of the concepts that we've explored thus far in the class.
-
 
 
 * We will start with an existing React application that simply maintains a todo list - see here: https://github.com/neerajk555/react-new-todo.git
