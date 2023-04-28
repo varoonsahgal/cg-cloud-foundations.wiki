@@ -13,6 +13,9 @@ Make sure to provide unique name to every resource - feel free to edit the confi
 
 > Note that Node.js and Terraform should both come pre-installed in Cloud9 so you should not need to install these things (but just in case you do we left the instructions here)
 * Next, install nodejs on your cloud9 instance by running the following command:
+
+<!--- testing 123  -->
+
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 . ~/.nvm/nvm.sh
