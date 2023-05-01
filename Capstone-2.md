@@ -39,17 +39,20 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 ## Goals in order:
 
-1. Create a Dockerfile for the sample application. 
-- Get ECS to work through the AWS console (manually). 
-- Get your containers to run successfully on the cloud. 
-- Document all your challenges as you go through this and please take screenshots. 
+1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway. 
+2. Create a Dockerfile for the sample application. Start setting up your CI/CD pipeline using Codebuild and Codepipeline.
+3. Get ECS to work through the AWS console (manually). 
+4. Get your containers to run successfully on the cloud. 
+5. Document all your challenges as you go through this and please take screenshots. 
 
- 2. Get a terraform file for everything - main.tf file
-3. Get secrets in Terraform to work.  For secrets management in Terraform, check out [this link](https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1)
+6. Setup a terraform file for everything - main.tf file. Use capstone 1 as a reference.
+7. Get secrets in Terraform to work.  For secrets management in Terraform, check out [this link](https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1)
 
-4. Try to get the same containers working in EKS
-5. Once you do step 4 (manually through the console), create a terraform file for the EKS flow
-6. Automate the terraform apply via the buildspec.yaml file
+8. You also probably want to setup your Terraform state to live in an S3 buckets to team members can not overwrite it.
+
+9. Now, Try to get the same containers working in EKS through the aws console.
+10. Then create a terraform file for the EKS flow
+11. Automate the terraform apply via the buildspec.yaml file as well for both ECS and EKS.
 
 
 
