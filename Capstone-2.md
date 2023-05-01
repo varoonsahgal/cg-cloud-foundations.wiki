@@ -4,14 +4,7 @@
 Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
 
 
-# Goals in order:
 
-1. 1. Finish ECS - get containers running successfully on cloud
-1. 2. Get a terraform file for that - main.tf file
-1. 3. Get secrets in Terraform to work.
-1. 4. Try to get the same containers working in EKS
-1. 5. Once you do step 4 (manually through the console), create a terraform file for the EKS flow
-1. 6. Automate the terraform apply via the buildspec.yaml file
 
 
 * In our capstone, we will bring together a lot of the concepts that we've explored thus far in the class.
@@ -44,9 +37,23 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 **For high availability and disaster recovery, you will deploy our application to 2 AZ or regions.  We will also want our S3 buckets to live in 2 different regions/AZ as well.**
 
+## Goals in order:
+
+1. Create a Dockerfile for the sample application. 
+- Get ECS to work through the AWS console (manually). 
+- Get your containers to run successfully on the cloud. 
+- Document all your challenges as you go through this and please take screenshots. 
+
+ 2. Get a terraform file for everything - main.tf file
+3. Get secrets in Terraform to work.  For secrets management in Terraform, check out [this link](https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1)
+
+4. Try to get the same containers working in EKS
+5. Once you do step 4 (manually through the console), create a terraform file for the EKS flow
+6. Automate the terraform apply via the buildspec.yaml file
 
 
-Notes:
+
+## Additional Notes
 * For the React application, you will just have to update the endpoint on line 10 here: https://github.com/neerajk555/react-new-todo/blob/main/src/components/PersonList.js  and replace that endpoint with whatever is generated via AWS API gateway. 
 * You may run into some CORS issues but you can resolve those by setting the appropriate headers.  Read below:
 
