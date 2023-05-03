@@ -35,6 +35,10 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 * Finally you will utilize Terraform to manage our infrastructure.  
 
+* Once you finish building your ECS pipeline, you can start adding a deployment of the same image to EKS using the same pipeline. Note that typically we would never deploy the same application to 2 different orchestrators (ECS and EKS), but for our purposes it's fine
+ 
+
+
 ## Goals in order:
 
 1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - but in that particular guide it mentions to use a Lambda proxy - disregard that and leave the Lambda proxy option disabled.
