@@ -35,8 +35,6 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 * Finally you will utilize Terraform to manage our infrastructure.  
 
-**For high availability and disaster recovery, you will deploy our application to 2 AZ or regions.  We will also want our S3 buckets to live in 2 different regions/AZ as well.**
-
 ## Goals in order:
 
 1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - but in that particular guide it mentions to use a Lambda proxy - disregard that and leave the Lambda proxy option disabled.
