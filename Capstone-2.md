@@ -39,7 +39,7 @@ Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentatio
 
 ## Goals in order:
 
-1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway. 
+1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - but in that particular guide it mentions to use a Lambda proxy - disregard that and leave the Lambda proxy option disabled.
 2. Create a Dockerfile for the sample application. Start setting up your CI/CD pipeline using Codebuild and Codepipeline.
 3. Get ECS to work through the AWS console (manually). 
 4. Get your containers to run successfully on the cloud. 
