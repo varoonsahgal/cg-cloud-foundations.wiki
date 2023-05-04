@@ -6,7 +6,7 @@ Step 1 - create a new cluster - don't enable any secrets:
 
 <img width="1087" alt="Screen Shot 2023-05-02 at 10 14 05 PM" src="https://user-images.githubusercontent.com/25653204/235836976-c99689c9-cb90-49fd-a7a1-b08118338000.png">
 
-Step 2 - Specify Networking -  Go with the default VPC and 3 subnets selected:
+Step 2 - Specify Networking -  Go with the default VPC and just select 3 of the subnets shown (you can disable any others):
 
 
 <img width="1086" alt="Screen Shot 2023-05-02 at 10 16 21 PM" src="https://user-images.githubusercontent.com/25653204/235837194-ed263a9a-878e-420f-bbde-f2709ea3474a.png">
