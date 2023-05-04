@@ -127,8 +127,15 @@ To customize this example for your own use case, you will need to modify the Ter
 
 Please check out https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1
 
-# EKS lab
-Note that in order to get an EKS up and running successfully you will likely have to grant your IAM user permissions for `iam:GetInstanceProfile` - so please go ahead and do that before following the guided instructions for EKS.
+# Deploying to EKS 
+
+If and when you finish deploying to ECS, you can start to work on deploying to EKS as well using the same build pipeline.  You can refer to the guide on EKS that we put together here for help in setting up your CI/CD pipeline: https://github.com/varoonsahgal/cg-capstone-2-docs
+
+To setup an EKS cluster - just have one person in your breakout room do this please - you can refer to the instructions here: https://github.com/varoonsahgal/cg-cloud-foundations/wiki/EKS-Cluster-setup
+
+
+
+Note that in order to get an EKS up and running successfully you may have to grant your IAM user permissions for `iam:GetInstanceProfile` - so please go ahead and do that before following the guided instructions for EKS.
 
 If you don't do that you may run into this issue:
 
@@ -145,7 +152,9 @@ Under Resources -> Select "All resources" -> Create the policy and then attach i
 
 <img width="1339" alt="Screen Shot 2023-03-12 at 1 35 26 PM" src="https://user-images.githubusercontent.com/25653204/224562099-c85dfd38-16e5-4430-a32e-83cad8a13eff.png">
 
-Then, go ahead and run the `eksctl create cluster -f cluster.yaml` command.  Be sure to modify the cluster name to make it unique, and be sure to only create resources in `us-west-2`.
+
+Then, go ahead and create the cluster and be sure to only create resources in `us-west-2`.
+
 
 
 
