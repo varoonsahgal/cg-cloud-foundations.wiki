@@ -1,6 +1,6 @@
 # Creating a Kubernetes Deployment 
 
-* We will create a Deployment that will roll out a ReplicaSet to bring up three instances of an nginx Pod. You must have a running Kubernetes cluster with the kubectl command-line tool configured and connected.
+* We will create a Deployment that will roll out a ReplicaSet to bring up five instances of an nginx Pod. You must have a running Kubernetes cluster with the kubectl command-line tool configured and connected.
 * Creating a Deployment is the same as creating a ReplicaSet, but Deployment is the kind property’s value. Moreso, strategy property and values need to be added to the manifest file.
 * Create a YAML manifest file named my-deployment.yaml using vi on the command line. Use syntax `vi my-deployment.yaml`
 * Copy, paste, and save the configuration below into your YAML file. **The indentation is very Important!**
@@ -42,7 +42,7 @@ spec.containers: ## the container name and image are declared in this field
 
 ```
 Name: ## Shows the name of the Deployment as declared in the manifest file
-Ready: ## This shows the number of replicas that are ready for use. In this case, all 3 out of 3 are ready for use
+Ready: ## This shows the number of replicas that are ready for use. In this case, all 5 out of 5 are ready for use
 Up-To-Date: ## This shows the up-to-date number of replicas out of the desired number declared in the YAML file
 Available: ## This shows the number of replicas that are available for use 
 Age: ## Shows the duration the application has been running
@@ -84,16 +84,16 @@ OR
 
 
 * In the above command, my-deployment is the name of the Deployment and my-deployment-container is the container name as declared in the YAML file. Check the description again and compare it to the original configuration - `kubectl describe deployment my-deployment`
-* Comparing the description outputs of the original and updated versions, we have changed the image version from nginx to nginx:1.18.0 as it is stated in the Pod template. In addition, there are more events compared to before the update describing the internal processes of the rolling update. It shows here that the Deployment updated the Pods by creating and scaling a new ReplicaSet of 3 replicas and destroying the old one. Check the ReplicaSet status for clarity. `kubectl get replicaset`
+* Comparing the description outputs of the original and updated versions, we have changed the image version from nginx to nginx:1.18.0 as it is stated in the Pod template. In addition, there are more events compared to before the update describing the internal processes of the rolling update. It shows here that the Deployment updated the Pods by creating and scaling a new ReplicaSet of 5 replicas and destroying the old one. Check the ReplicaSet status for clarity. `kubectl get replicaset`
 
 ### Method 2
 
 ***
 
 * Directly editing the manifest YAML file. Alternatively, you can edit the Deployment YAML file and change the current image version from nginx:1.18.0 to nginx:1.19.1 by running the below command then save and exit the terminal `kubectl edit deployment.v1.apps/my-deployment`
-* Check the status of the Deployment to see that we still have 3 deployments ready `kubectl get deployment my-deployment`
+* Check the status of the Deployment to see that we still have 5 deployments ready `kubectl get deployment my-deployment`
 * Check the description of the Deployment to see that the image has been updated `kubectl describe deployment my-deployment`
-* Finally, checking the ReplicaSet status, you can see that we created a new Deployment and scaled it up to 3 replicas while the old one was scaled down to 0. Check the ReplicaSet status - `kubectl get replicaset`
+* Finally, checking the ReplicaSet status, you can see that we created a new Deployment and scaled it up to 5 replicas while the old one was scaled down to 0. Check the ReplicaSet status - `kubectl get replicaset`
 * Clean-up: Delete the Deployment using the `kubectl delete` command.
 
 
