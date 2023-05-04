@@ -1,4 +1,7 @@
-create a new cluster - don't enable any secrets:
+# Creating a cluster in EKS
+Here are steps on creating a cluster in EKS.
+
+Step 1 - create a new cluster - don't enable any secrets:
 
 
 <img width="1087" alt="Screen Shot 2023-05-02 at 10 14 05 PM" src="https://user-images.githubusercontent.com/25653204/235836976-c99689c9-cb90-49fd-a7a1-b08118338000.png">
