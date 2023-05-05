@@ -1,10 +1,4 @@
-
-# Presentation guidelines
-
-Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
-
-
-
+# Capstone overview
 
 
 * In our capstone, we will bring together a lot of the concepts that we've explored thus far in the class.
@@ -156,7 +150,9 @@ Under Resources -> Select "All resources" -> Create the policy and then attach i
 Then, go ahead and create the cluster and be sure to only create resources in `us-west-2`.
 
 
+# Presentation guidelines
 
+Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
 
 
 
