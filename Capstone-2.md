@@ -150,6 +150,41 @@ Under Resources -> Select "All resources" -> Create the policy and then attach i
 Then, go ahead and create the cluster and be sure to only create resources in `us-west-2`.
 
 
+# Other notes on EKS
+
+With EKS, you will have to setup a load balancer service and in addition to that an ingress which may look something like this in your `ingress.yaml`:
+
+
+```
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: g5-ingress
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/target-type: ip
+spec:
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: g5-todo-service
+                port:
+                  number: 80
+```
+
+And then of course apply it like so: 
+
+```
+kubectl apply -f ingress.yaml
+```
+
+
 # Presentation guidelines
 
 Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
