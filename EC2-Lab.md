@@ -128,7 +128,7 @@ Then, click on the AMI ID and then the Launch instance from AMI button on the to
 
 30.  Finally, click the Launch instance orange button on the bottom right.
 
-31.  Now, the question is do you have Apache already installed in the new EC2 instance?  You should by default!  Visit the public IP from a browser and you should see the Apache red Test page.
+31.  Now, the question is do you have Apache already installed in the new EC2 instance?  You should by default!  Visit the public IP from a browser and you should see the Apache red Test page.  You may instead see a page that says "It works!" - and that is totally fine as well.
 
 But remember, we did NOT install Apache manually for this EC2 instance - the reason it came with the instance is because we created our very own AMI with Apache pre-installed.  Pretty cool right? 
 
