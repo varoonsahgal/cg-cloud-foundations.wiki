@@ -1,4 +1,4 @@
-1. Inside an EC2 instance, do EC2 connect to connect to it
+1. Inside an EC2 instance (in us-west-2 spin up a new one if you don't have one already), do EC2 connect to connect to it
 1. The nice thing is that it comes with the AWS CLI - for example, you can run: `aws iam list-users`.  Go ahead and run that command.
 1. It will suggest that you run `aws configure` so that you can "sign in" with your credentials to an EC2 instance.
 But that’s typically a bad idea because it means that anyone in our account can then connect to that EC2 instance and retrieve the values of our credentials (access key + secret key) in our EC2 instance. That being said we will do this later in the class for convenience- although it's not something you want to do in a corporate AWS account.
