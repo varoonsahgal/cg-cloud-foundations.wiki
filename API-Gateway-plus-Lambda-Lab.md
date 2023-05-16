@@ -4,6 +4,8 @@ https://docs.aws.amazon.com/lambda/latest/dg/services-apigateway-tutorial.html
 
 Note that you should skip the pre-requisites section - it is not necessary - so you can jump straight to the create permissions policy section.
 
+Please be sure to run `aws configure` in your virtual machines before you proceed to run through the lab.
+
 Some considerations as other people run through the lab simultaneously:
 
 - when creating an IAM policy, just create it with a unique name - ie add your initials to avoid conflicts
