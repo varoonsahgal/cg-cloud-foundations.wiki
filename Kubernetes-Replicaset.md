@@ -22,7 +22,7 @@ spec:
       - name: my-container
         image: nginx
 ```
-* Create the ReplicaSet with this command - `kubectl create -f replicaset-app.yaml`
+* Create the ReplicaSet with this command - `kubectl apply -f replicaset-app.yaml`
 * Once the ReplicatSet is running, you can check its status - `kubectl get replicaset my-replicaset`
 * Next, you can check the status of the Pods running in the ReplicaSet - `kubectl get Pods` 
 
