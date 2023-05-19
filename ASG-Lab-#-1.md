@@ -1,4 +1,4 @@
-Execute this lab - please keep all names unique:
+Execute this lab - please keep all names unique - please do not delete the EC2 instance after you create it:
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux
 
