@@ -125,7 +125,7 @@ Think about why.🤔
 
 Well it basically makes our Terraform module less reusable and composable if we hardcode the instance name there.
 
-So, instead of hardcoding variable we can use variables so that our modules are more reusable and composable.  
+So, instead of hardcoding values, we can use variables so that our modules are more reusable and composable.  
 
 If you're familiar with traditional programming languages, it can be useful to compare Terraform modules to function definitions - and if terraform modules are like function definitions then:
 * Input variables are like function arguments.
