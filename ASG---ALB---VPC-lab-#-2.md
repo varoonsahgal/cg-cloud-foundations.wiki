@@ -1,5 +1,5 @@
 
-Run through this lab and the optional section as well:
+Run through this lab and the optional section on VPC endpoints as well:
 
 https://catalog.workshops.aws/general-immersionday/en-US/advanced-modules/network
 
