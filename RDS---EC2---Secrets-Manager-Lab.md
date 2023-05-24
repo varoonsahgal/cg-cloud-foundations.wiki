@@ -6,7 +6,7 @@ Second, execute the tutorial here - you can put all resources you create in the 
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
 
-When setting up the database, any 5.7.x version should be OK - 5.7.33 is not a version you will see in the dropdown anymore.
+When setting up the database, any 5.7.x version should be OK - 5.7.33 is not a version you will see in the dropdown anymore.  Please keep all names unique - you can prepend names with your breakout room number to ensure uniqueness.
 
 For secrets manager, go to this link: https://us-west-2.console.aws.amazon.com/secretsmanager/landing?region=us-west-2
 
