@@ -6,10 +6,12 @@ Second, execute the tutorial here - you can put all resources you create in the 
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
 
+When setting up the database, any 5.7.x version should be OK - 5.7.33 is not a version you will see in the dropdown anymore.
+
 For secrets manager, go to this link: https://us-west-2.console.aws.amazon.com/secretsmanager/landing?region=us-west-2
 
 
-Choose one person in your breakout room to create the RDS instance and the secret (when you get to that point).  Then, to access RDS from EC2, you will need to modify the security group associated with RDS.
+Because we will hit a rate limit if everyone in the class creates an RDS database at the same time, please choose one person in your breakout room to create the RDS instance and the secret (when you get to that point).  Then, to access RDS from EC2, you will need to modify the security group associated with RDS.
 
 You can add the secrets manager policy to your IAM user yourself:
 
