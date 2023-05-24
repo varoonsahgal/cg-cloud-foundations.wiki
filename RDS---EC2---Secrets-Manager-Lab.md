@@ -1,10 +1,10 @@
-Execute the tutorial here:
-
-https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
-
-But first, complete the pre-requisite here by spinning up an EC2 instance as per this page (no need to run through the rest of the lab):
+First, complete the pre-requisite here by spinning up an EC2 instance as per this page (no need to run through the rest of the lab):
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux/2-ec2
+
+Second, execute the tutorial here - you can put all resources you create in the default VPC:
+
+https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
 
 For secrets manager, go to this link: https://us-west-2.console.aws.amazon.com/secretsmanager/landing?region=us-west-2
 
