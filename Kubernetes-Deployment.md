@@ -99,7 +99,7 @@ OR
 
 ## Rollback
 
-Now, let’s update our deployment.yaml file to use nginx image instead of httpd inside the deployment.yaml file.  Go ahead and reapply the deployment file via `kubectl apply –f deployment.yaml`
+Now, let’s update our deployment.yaml file to use httpd image instead of nginx inside the deployment.yaml file.  Go ahead and reapply the deployment file via `kubectl apply –f deployment.yaml`
 
 This is the equivalent of doing a new release for our application!
 
