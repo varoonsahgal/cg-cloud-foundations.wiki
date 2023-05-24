@@ -22,7 +22,9 @@ For secrets manager, go to this link: https://us-west-2.console.aws.amazon.com/s
 # Troubleshooting
 Once you've setup the DB and your EC2 instances,  everyone should be able to connect their respective EC2 instance to RDS.  In other words, a single RDS instance is able to handle multiple EC2 connections.
 
-However, you will notice that by default your EC2 instance will not connect - your job is to figure out why!  Try logging into the EC2 instance and looking at the PHP files that are used to connect to the database - you will have to edit some of the configuration (for secret name and database name since we are using unique names that don't match up with the instructions) to get the RDS link on this page to work:
+However, you will notice that by default your EC2 instance will not connect - your job is to figure out why!  Try logging into the EC2 instance and looking at the PHP files that are used to connect to the database - you will have to edit some of the configuration in the `/var/www/html` directory since that is where Apache looks to serve up the webpages and stores config pages as well.
+
+You will likely have to edit the secret name and database name since we are using unique names that don't match up with the instructions to get the RDS link on this page to work:
 
 <img width="870" alt="Screen Shot 2023-05-24 at 10 25 20 AM" src="https://github.com/varoonsahgal/cg-cloud-foundations/assets/25653204/bab7fd4c-6def-452f-8f86-4c731be9dedc">
 
