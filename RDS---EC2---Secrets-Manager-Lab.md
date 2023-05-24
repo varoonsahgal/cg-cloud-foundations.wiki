@@ -17,7 +17,7 @@ You will notice that what's missing from the instructions is the option to choos
 <img width="822" alt="Screen Shot 2023-05-24 at 10 13 34 AM" src="https://github.com/varoonsahgal/cg-cloud-foundations/assets/25653204/79fcf220-1f23-434e-b89f-9e3fc583ff7e">
 
 
-For secrets manager, go to this link: https://us-west-2.console.aws.amazon.com/secretsmanager/landing?region=us-west-2
+For secrets manager, you should actually be able to setup the secret directly via the RDS page - you will likely have to add permissions to your user to secret manager.  So you should be able to skip that step in the instructions
 
 # Troubleshooting
 Once you've setup the DB and your EC2 instances,  everyone should be able to connect their respective EC2 instance to RDS.  In other words, a single RDS instance is able to handle multiple EC2 connections.
