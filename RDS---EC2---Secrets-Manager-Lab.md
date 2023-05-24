@@ -1,17 +1,26 @@
-First, complete the pre-requisite here by spinning up an EC2 instance as per this page (no need to run through the rest of the lab):
+1. everyone should complete the pre-requisite here by spinning up an EC2 instance as per this page (no need to run through the rest of the lab):
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux/2-ec2
 
-Second, execute the tutorial here - you can put all resources you create in the default VPC:
+2. Because we will hit a rate limit if everyone in the class creates an RDS database at the same time, please choose one person in your breakout room to create the RDS instance and the secret (when you get to that point).  Then, to access RDS from EC2, you will need to modify the security group associated with RDS.
+
+Here are instructions on setting up RDS can put all resources you create in the default VPC:
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
 
+Some important notes:
+
 When setting up the database, any 5.7.x version should be OK - 5.7.33 is not a version you will see in the dropdown anymore.  Please keep all names unique - you can prepend names with your breakout room number to ensure uniqueness.
+
+You will notice that what's missing from the instructions is the option to choose one EC2 instance in your breakout room to connect to the database at the time of RDS creation - you can go ahead and do that (you should have also setup a security group earlier with an inbound rule for a given EC2 instance):
+
+<img width="822" alt="Screen Shot 2023-05-24 at 10 13 34 AM" src="https://github.com/varoonsahgal/cg-cloud-foundations/assets/25653204/79fcf220-1f23-434e-b89f-9e3fc583ff7e">
+
 
 For secrets manager, go to this link: https://us-west-2.console.aws.amazon.com/secretsmanager/landing?region=us-west-2
 
-
-Because we will hit a rate limit if everyone in the class creates an RDS database at the same time, please choose one person in your breakout room to create the RDS instance and the secret (when you get to that point).  Then, to access RDS from EC2, you will need to modify the security group associated with RDS.
+# Troubleshooting
+Once you've setup the DB and your EC2 instances,  everyone should be able to connect their respective EC2 instance to RDS.  In other words, a single RDS instance is able to handle multiple EC2 connections.
 
 You can add the secrets manager policy to your IAM user yourself:
 
