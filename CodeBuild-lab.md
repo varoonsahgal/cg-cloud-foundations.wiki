@@ -17,6 +17,7 @@ Some notes:
 
 1. You might run into an error with the build - how do you fix it?  Try troubleshooting, if stuck ask your group for help or me!
 
+1. BONUS milestone: try uploading the "input" source code to CodeCommit in AWS instead of an S3 bucket
 
 Also, complete this lab as well:
 
