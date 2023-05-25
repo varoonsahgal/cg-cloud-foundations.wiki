@@ -15,6 +15,8 @@ Some notes:
 
 1. And for the codebuild project name, please add your name as well to make it unique from other students.
 
+1. You might run into an error with the build - how do you fix it?  Try troubleshooting, if stuck ask your group for help or me!
+
 
 Also, complete this lab as well:
 
