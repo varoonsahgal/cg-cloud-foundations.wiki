@@ -72,7 +72,7 @@ We would be following the steps as mentioned below in order so that we would be 
 * Create an AWS ECS service.
 * Create an elastic load balancer for traffic balancing.
 
-**Step 1. Cloning the Weather Web Application on the cloud9 machine**
+**Step 1. Cloning the Todo Web Application on the cloud9 machine**
 
 * First, run the following command to clone the React application and navigate to the project’s directory: 
   `git clone https://github.com/neerajk555/to-do-things`
