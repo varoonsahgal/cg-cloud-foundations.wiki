@@ -428,7 +428,7 @@ resource "aws_security_group" "service_security_group" {
 * If you again check your target containers, they should now be healthy status
 * You should also be able to access your containers through your load balancer URL
 
-* We have successfully migrated our local React Web Weather application on the AWS ECS Services using the Terraform as Infrastructure as Code tool. 
+* We have successfully migrated our local React Web Todo application on the AWS ECS Services using the Terraform as Infrastructure as Code tool. 
 
 **BONUS Milestone:** _If you have successfully executed this project using Docker and Terraform scripts - try deploying this application using AWS Console -UI. Understand the challenges. Makes notes for the final presentation Deck - on the pro's and con's of the 2 different process! **_
 
