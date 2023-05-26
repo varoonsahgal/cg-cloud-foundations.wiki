@@ -6,6 +6,7 @@
 - For network settings select SSH instead of SSM
 - To disable managed credentials in the cloud9 instance - go to the gear icon and then to AWS Settings -> Credentials
 - you can use one person in your groups creds to run "aws configure" and configure the cloud9 instance with those creds
+- you will also need to delete the aws creds that are already preconfigure in the "~/.aws" directory and re-run aws configure with someone's creds
 - You may want to share the tfstate file in an s3 bucket so that you don't overwrite it when working with each other - to do that you can follow the instructions here: https://github.com/varoonsahgal/tf-fundamentals/tree/main/exercises/04a
 - For name of ECR repo, put in your group # - ie “my-first-ecr-repo-group1”
 - Please be consistent with names, and ensure they are unique
