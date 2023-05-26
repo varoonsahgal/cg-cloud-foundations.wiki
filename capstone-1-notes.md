@@ -1,4 +1,9 @@
 - Have one person in your group setup a new Cloud9 environment from scratch and share their screen
-- Then that person can share the cloud9 environment with other people in the group by going to the share option in the top right - you can just add people with their IAM usernames which in our case is just "participant-lab-<YOURID>".
+- Then that person can share the cloud9 environment with other people in the group by going to the share option in the top right - you can just add people with their IAM usernames which in our case is just "participant-lab-<YOURID>"
+- Name it something unique
+- Select t3.small for the instance type
+- Select 1 hour for timeout
+- For network settings select SSH instead of SSM
+- You may want to share the tfstate file in an s3 bucket so that you don't overwrite it when working with each other - to do that you can follow the instructions here: https://github.com/varoonsahgal/tf-fundamentals/tree/main/exercises/04a
 - For name of ECR repo, put in your group # - ie “my-first-ecr-repo-group1”
 - Please be consistent with names, and ensure they are unique
