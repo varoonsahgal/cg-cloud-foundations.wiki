@@ -29,3 +29,6 @@ resource "aws_instance" "vs-terraform-instance" {
 
 }
 ```
+
+Run `terraform plan` and then `terraform apply --autocomplete` if everything in plan looks good!
+
