@@ -1,6 +1,8 @@
 In this lab, we will see how Terraform import works.
 
-First, create a new directory called "tfimport".  Then, create a main.tf file inside that directory - it should look like this:
+First, create a new directory called "tfimport".  Then, create a main.tf file inside that directory - it should look like this
+
+Be sure to change the tag name of the EC2 instance to something unique for yourself
 
 ```js
 terraform {
@@ -20,6 +22,10 @@ provider "aws" {
 resource "aws_instance" "vs-terraform-instance" {
   ami="ami-05271c3476a27e1a6"
   instance_type="t2.micro"
+
+   tags = {
+    Name = "VarooninstanceTF"
+  }
 
 }
 ```
