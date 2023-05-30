@@ -15,7 +15,7 @@
 * The flow will look like something like this:
 <img width="773" alt="Screen Shot 2023-01-20 at 12 04 34 PM" src="https://user-images.githubusercontent.com/25653204/213760116-406c4617-8b29-429d-a6d7-65e8ec7df110.png">
 
-* Get it deployed to ECS first, then we can try EKS later!
+* Get it deployed to ECS first, then get it deployed to EKS later!
 
 * We will load the initial todos that get displayed in the application by hitting an API which utilizes a Lambda that will then retrieve the initial todos from an S3 bucket (which you populate)
  
@@ -35,7 +35,7 @@
 
 ## Goals in order:
 
-1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - but in that particular guide it mentions to use a Lambda proxy - disregard that and leave the Lambda proxy option disabled.
+1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - in that guide there is a deliberate error that you will run into.  You should be able to troubleshoot and fix!
 2. Create a Dockerfile for the sample application. Start setting up your CI/CD pipeline using Codebuild and Codepipeline.
 3. Get ECS to work through the AWS console (manually). 
 4. Get your containers to run successfully on the cloud. 
