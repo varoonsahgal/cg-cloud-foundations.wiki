@@ -32,3 +32,6 @@ resource "aws_instance" "vs-terraform-instance" {
 
 Run `terraform plan` and then `terraform apply --autocomplete` if everything in plan looks good!
 
+
+Then, create an EC2 instance directly in the console.  You can name it `<Your initials-EC2Console>`
+
