@@ -35,3 +35,13 @@ Run `terraform plan` and then `terraform apply --autocomplete` if everything in 
 
 Then, create an EC2 instance directly in the console.  Go forward with the defaults and proceed without an SSH key.  You can name it `<Your initials-EC2Console>`
 
+You can run `terraform state list` to see that only the EC2 instance that you created in the terraform file is the only Ec2 instance that exists.
+
+Now, let's import via the command: `terraform import aws_instance.console <instance id>`
+
+You will get an error and then you need to put in the actual resource block in your main.tf file
+
+Finally, once you do that, re run the import command.  Upon success you can run `terraform state list` again and see that you now have 2 ec2 instances managed by Terraform!
+
+The whole point of this is to basically put our console created EC2 instance into our tfstate file - we typically do not want to manually edit the tfstate file so import is the way to go!
+
