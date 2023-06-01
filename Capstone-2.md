@@ -46,10 +46,11 @@
 
 8. You also probably want to setup your Terraform state to live in an S3 buckets to team members can not overwrite it.
 
+8.5 Challenge exercise: see if you can create your own Docker image for Codebuild with Terraform pre-installed.  This saves us the minute or 2  that it takes to install Terraform on the Codebuild server each time we do a deployment.
+
 9. Now, Try to get the same containers working in EKS through the aws console.
 10. Then create a terraform file for the EKS flow
 11. Automate the terraform apply via the buildspec.yaml file as well for both ECS and EKS.
-
 
 
 ## Additional Notes
