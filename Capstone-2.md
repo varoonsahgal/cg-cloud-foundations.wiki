@@ -190,5 +190,9 @@ kubectl apply -f ingress.yaml
 
 Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
 
+# Overview Diagram
+
+![Capstone2-Overview](https://github.com/varoonsahgal/cg-cloud-foundations/assets/25653204/e1425486-6456-40cc-8eab-cd05fd6d9569)
+
 
 
