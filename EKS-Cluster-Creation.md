@@ -11,5 +11,16 @@
 Aside: 
 A node group is basically a group of ec2 instance(s) where your kubernetes pods will run.  If you were to choose Fargate, that would be serverless and we would not have actual ec2 instances that we can access since those are managed by AWS behind the scenes/inaccessible to us (hence "serverless")
 
-10. For Node IAM role you will need to create a new role in IAM.  Navigate to IAM -> Roles -> Create role -> Choose EC2 (Under use cases) -> 
+10. For Node IAM role you will need to create a new role in IAM.  Because a node is basically an EC2 instance, we will create a role for EC2 (not EKS as you might think).
+
+Navigate to IAM -> Roles -> Create role -> Choose EC2 (Under use cases) -> for policies, choose `AmazonEKSWorkerNodePolicy`, `AmazonEKS_CNI_Policy`, and `AmazonEC2ContainerRegistryReadOnly` as well (so that our pods can have permissions to pull images from ECR).
+
+Give the role a name: `group#-eks-node-group-role`, and create the role.
+
+11. Finally, select the Node IAM Role that you just created in the dropdown.  Then go with all the defaults on that page including labels/taints, etc.
+
+12. On the next page under Node group scaling config, set the min max and desired size each to "1".  Then choose next.
+
+13. For networking, go with all the defaults.  Then, hit create to create the node group.  That could take a few minutes to get it up and running.
+
 
