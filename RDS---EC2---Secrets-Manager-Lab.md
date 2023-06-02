@@ -1,4 +1,4 @@
-1. everyone should complete the pre-requisite here by spinning up an EC2 instance as per this page (no need to run through the rest of the lab):
+1. Everyone should complete the pre-requisite here by spinning up an EC2 instance as per this page (no need to run through the other parts of the lab):
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux/2-ec2
 
@@ -29,6 +29,6 @@ You will likely have to edit the secret name and database name since we are usin
 <img width="870" alt="Screen Shot 2023-05-24 at 10 25 20 AM" src="https://github.com/varoonsahgal/cg-cloud-foundations/assets/25653204/bab7fd4c-6def-452f-8f86-4c731be9dedc">
 
 
-Also not that you can add the secrets manager policy to your IAM user yourself:
+Also note that you can add the secrets manager policy to your IAM user yourself:
 
 <img width="1221" alt="Screen Shot 2023-03-06 at 5 43 54 PM" src="https://user-images.githubusercontent.com/25653204/223270081-07b208cb-c4dc-44e3-9c22-110a334d3837.png">
