@@ -4,7 +4,7 @@ https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec
 
 2. Because we will hit a rate limit if everyone in the class creates an RDS database at the same time, please choose one person in your breakout room to create the RDS instance and the secret (when you get to that point).  Then, to access RDS from EC2, you will need to modify the security group associated with RDS.
 
-Here are instructions on setting up RDS can put all resources you create in the default VPC:
+Here are instructions on setting up RDS - you can put all resources you create in the default VPC:
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
 
