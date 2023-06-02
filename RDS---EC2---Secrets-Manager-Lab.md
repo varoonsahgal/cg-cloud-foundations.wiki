@@ -8,6 +8,8 @@ Here are instructions on setting up RDS - you can put all resources you create i
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/50-rds/rds
 
+Please run through all the steps, except for the deletion, which you can save for later.
+
 Some important notes:
 
 When setting up the database, any 5.7.x version should be OK - 5.7.33 is not a version you will see in the dropdown anymore.  Please keep all names unique - you can prepend names with your breakout room number to ensure uniqueness.
