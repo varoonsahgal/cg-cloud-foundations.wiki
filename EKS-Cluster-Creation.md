@@ -23,4 +23,12 @@ Give the role a name: `group#-eks-node-group-role`, and create the role.
 
 13. For networking, go with all the defaults.  Then, hit create to create the node group.  That could take a few minutes to get it up and running.
 
+14.  Next we want to setup your kubeconfig locally in your virtual machine - follow the steps here: https://docs.aws.amazon.com/eks/latest/userguide/create-kubeconfig.html
+
+Run `aws sts get-caller-identity` 
+
+You will then want to run `aws eks update-kubeconfig --region us-west-2 --name my-cluster` - replace my-cluster with the name of your cluster
+
+
+
 
