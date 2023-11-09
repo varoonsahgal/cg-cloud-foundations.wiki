@@ -1,4 +1,4 @@
-### Deploying Dockerised React Application on AWS ECS using the Terraform
+### Deploying Dockerised React Application on AWS ECS using Terraform
 
 In this project, we would be working on a pre-developed React Application, which can be easily cloned from [GitHub Repo](https://github.com/neerajk555/to-do-things) and deploy the web application in the containers using the AWS Elastic Container Service(ECS) using the Terraform as an Infrastructure as Code tool.
 
