@@ -17,6 +17,9 @@ Tokenvalidation - empty
 
 b. Getting the token can be difficult for testing so you can skip that for now
 
+c. use your own IAM user to deal with CodeCommit - generate
+CodeCommit credentials using your IAM user)
+
 
 2. Please be sure to give unique names for all resources you create - this is because we are using a shared account, so we can not have 2 or more resources (like lambdas) with the same exact name - and the same goes for other AWS services.  You can do that by adding your name and/or initials to the different resources.  Please be sure to note down the names that you use and be consistent as well.
 
