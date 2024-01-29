@@ -6,8 +6,11 @@ https://aws.amazon.com/getting-started/hands-on/build-serverless-web-app-lambda-
 
 Some notes:
 
+
 1a. In module 1, use your own IAM user to deal with CodeCommit - you can generate
 CodeCommit credentials using your IAM user
+
+Also, for the repository that you create in CodeCommit - make sure that the name is unique.
 
 1b. When you get to module 4 -> Create a new resource and method -> step Q:
 
