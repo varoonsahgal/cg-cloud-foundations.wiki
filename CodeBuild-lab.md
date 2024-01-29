@@ -7,7 +7,7 @@ https://docs.aws.amazon.com/codebuild/latest/userguide/getting-started.html
 Some notes:
 
 
-Please use the image as shown below:
+For step 5, Please use the image as shown below:
 
 
 <img width="726" alt="Screenshot 2024-01-29 at 2 12 21 PM" src="https://github.com/varoonsahgal/cg-cloud-foundations/assets/25653204/fcf0b457-7e0c-4348-ad91-4a91af6f9e49">
