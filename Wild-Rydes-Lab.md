@@ -6,7 +6,10 @@ https://aws.amazon.com/getting-started/hands-on/build-serverless-web-app-lambda-
 
 Some notes:
 
-1. When you get to module 4 -> Create a new resource and method -> step Q:
+1a. In module 1, use your own IAM user to deal with CodeCommit - you can generate
+CodeCommit credentials using your IAM user
+
+1b. When you get to module 4 -> Create a new resource and method -> step Q:
 
 You will not see the Cognito user pool authorizer in the drop-down list so you will need to add it manually - to do that: 
 
