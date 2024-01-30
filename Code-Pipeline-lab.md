@@ -2,7 +2,12 @@ Execute the tutorial at: https://docs.aws.amazon.com/codepipeline/latest/usergui
 
 Please ensure you are in the `us-west-2` region as you go through the lab.  You can validate that in the top right corner of the AWS console.
 
-Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.  If you don't have a Github account you will need to setup a personal access token so that you can push from the command line to your Github repository.
+Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.  If you are creating a brand new Github account, you will also need to setup a personal access token so that you can push from the command line to your Github repository.
+
+Please create a new public Github account if you do not already have one by going to github.com
+
+Instructions on setting up a personal access token for Github: https://docs.github.com/en/enterprise-server@3.9/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
+
 
 
 You should create a repository with the same contents as this repo here: https://github.com/varoonsahgal/sample-aws-ap
