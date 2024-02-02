@@ -8,5 +8,4 @@ Then, execute the lab here on S3 as well:
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/60-s3/s3
 
-Note that in order to connect the EC2 instance to S3 in step 4 of the S3 lab ("Accessing objects stored in S3") you might have to spin up a new EC2 instance with a web server if you don't have one running from earlier - the instructions to do that are here: https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux/2-ec2 - Note that's the only page you need to follow to spin up a new EC2 instance!
-
+Be sure to run through the pre-reqs and setup the EC2 instance in CloudFormation as well for the S3 lab.
