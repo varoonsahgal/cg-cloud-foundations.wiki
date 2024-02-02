@@ -447,8 +447,8 @@ terraform {
 # Configure the AWS Provider
 provider "aws" {
     region="us-west-2"
-    access_key = "Replace your access key"
-    secret_key = "Replace your secret key"
+    # You do NOT want to have your access keys here!!
+
 }
 
 # Providing a reference to our default VPC
