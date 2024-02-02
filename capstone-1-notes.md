@@ -1,5 +1,5 @@
 - Have one person in your group setup a new Cloud9 environment from scratch and share their screen
-- Then that person can share the cloud9 environment with other people in the group by going to the share option in the top right - you can just add people with their IAM usernames which in our case is just "participant-lab-<YOURID>"
+- Then that person can share the cloud9 environment with other people in the group by going to the share option in the top right - you can just add people with their IAM usernames which in our case is just "student-lab-<YOURID>"
 - Name it something unique
 - Select t3.small for the instance type
 - Select 1 hour for timeout
