@@ -74,8 +74,7 @@ We would be following the steps as mentioned below in order so that we would be 
 
 **Step 1. Cloning the Todo Web Application on the cloud9 machine**
 
-Note that the instructor will demo these steps - so you should not need to do it yourself!
-
+* Note that the instructor will demo these steps - so you should not need to do it yourself!
 * First, run the following command to clone the React application and navigate to the project’s directory: 
   `git clone https://github.com/neerajk555/to-do-things`
 * Next, create an npm project: `cd to-do-things`
