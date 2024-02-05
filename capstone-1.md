@@ -74,12 +74,13 @@ We would be following the steps as mentioned below in order so that we would be 
 
 **Step 1. Cloning the Todo Web Application on the cloud9 machine**
 
+Note that the instructor will demo these steps - so you should not need to do it yourself!
+
 * First, run the following command to clone the React application and navigate to the project’s directory: 
   `git clone https://github.com/neerajk555/to-do-things`
 * Next, create an npm project: `cd to-do-things`
 * Install all the pre-requisite Node packages: `npm install`
 * Run the React web application `npm start`
-* You should see your app at `http://localhost:3000/:`
 * Our app can be accessed using the public IP. But we will look into that later. Do a Ctrl+c to exit. 
 * _If you are interested to see the mock React App and it's output - perform all the above mentioned steps(Cloning the React Web Application) on your training VM._
 
