@@ -46,7 +46,7 @@
 5. Document all your challenges as you go through this and please take screenshots. 
 
 6. Setup a terraform file for everything - main.tf file. Use capstone 1 as a reference.
-7. Get secrets in Terraform to work.  For secrets management in Terraform, check out [this link](https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1)
+7. Get secrets in Terraform to work. Please do NOT put your access credentials in a Github repository.  For secrets management in Terraform, check out [this link](https://blog.gruntwork.io/a-comprehensive-guide-to-managing-secrets-in-your-terraform-code-1d586955ace1)
 
 8. You also probably want to setup your Terraform state to live in an S3 buckets to team members can not overwrite it.
 
