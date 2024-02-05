@@ -3,6 +3,7 @@
 
 * In our capstone, we will bring together a lot of the concepts that we've explored thus far in the class.
 
+* Please prep a short presentation for Friday as well.  Each member should speak about 4 minutes max.
 
 * We will start with an existing React application that simply maintains a todo list - see here: https://github.com/neerajk555/react-new-todo.git
 
