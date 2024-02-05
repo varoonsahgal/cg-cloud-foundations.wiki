@@ -43,6 +43,7 @@ sudo usermod -a -G docker ec2-user
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 . ~/.nvm/nvm.sh
 nvm install 16
+nvm use 16
 ```
 * Test that Node.js is installed and running correctly by typing the following at the command line. 
 `node -e "console.log('Running Node.js ' + process.version)"`
