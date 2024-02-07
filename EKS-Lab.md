@@ -39,7 +39,7 @@ wget https://usaa-aws-resources.s3.amazonaws.com/eks-lab/cluster-fargate-3.yaml
 vi cluster-fargate-3.yaml
 ```
 
-6. Using vi, update the VPC id and Private Subnet IDs & their CIDRs (according to the VPC you have created in your account) in this file and then save it. Be careful about the AZs mentioned in the file. 
+6. Using vi or nano, update the VPC id and Private Subnet IDs & their CIDRs (according to the VPC you have created in your account) in this file and then save it. Be careful about the AZs mentioned in the file. 
 
 <!--
 6. In a new tab, create a NAT Gateway in one of the Public Subnets. Assign Elastic IP to it as well. 
@@ -50,7 +50,7 @@ Note step 7 has been removed...
 
 8. Install kubectl  - [Installing kubectl - Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)  (look for Linux tab)
 9. Install eksctl - [The eksctl command line utility - Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/eksctl.html) (look for Linux tab)
-10. Execute:
+10. Execute this command, keeping the cluster name :
 ```console
 eksctl create cluster -f cluster-fargate-3.yaml
 ```
