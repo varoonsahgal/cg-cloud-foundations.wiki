@@ -157,6 +157,14 @@ Then, go ahead and create the cluster and be sure to only create resources in `u
 
 # Other notes on EKS
 
+As you setup your application in EKS, you will also find these links helpful as well:
+
+https://docs.aws.amazon.com/eks/latest/userguide/aws-load-balancer-controller.html
+
+and 
+
+https://docs.aws.amazon.com/eks/latest/userguide/aws-load-balancer-controller.html
+
 With EKS, you will have to setup a load balancer service and in addition to that an ingress which may look something like this in your `ingress.yaml`:
 
 
