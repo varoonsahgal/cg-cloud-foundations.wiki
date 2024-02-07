@@ -41,6 +41,8 @@ vi cluster-fargate-3.yaml
 
 6. Using vi or nano, update the VPC id and Private Subnet IDs & their CIDRs (according to the VPC you have created in your account) in this file and then save it. Be careful about the AZs mentioned in the file. 
 
+Also, update the cluster name to something unique to your group, and region to us-west-2
+
 <!--
 6. In a new tab, create a NAT Gateway in one of the Public Subnets. Assign Elastic IP to it as well. 
 7. Update the Private Route Table to have a route for this NAT Gateway (for target 0.0.0.0/0). All the routes in the private Route Table should show as ACTIVE. You can update the older 0.0.0.0/0 route itself.
