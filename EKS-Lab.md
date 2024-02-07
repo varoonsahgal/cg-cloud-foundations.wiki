@@ -15,7 +15,7 @@ Here are the steps to take:
 
 1. In this lab, you will create EKS Fargate Cluster & see a pod’s interaction with an AWS service (by using an IAM role). Later on you will deploy an application and expose it via Load Balancer as well.
 
-1. Run this command to create a VPC in which we will deploy our EKS cluster - this will create a VPC with 2 public subnets and 2 private subnets.  Replace the stack name (`<your-group>`) with your group name:
+2. Run this command to create a VPC in which we will deploy our EKS cluster - this will create a VPC with 2 public subnets and 2 private subnets.  Replace the stack name (`<your-group>`) with your group name:
 
 ```
 aws cloudformation create-stack \
@@ -24,10 +24,10 @@ aws cloudformation create-stack \
   --template-url https://s3.us-west-2.amazonaws.com/amazon-eks/cloudformation/2020-10-29/amazon-eks-vpc-private-subnets.yaml
 ```
 
-1. You should execute these commands from an EC2 instance (Amazon Linux) launched in the public subnet of your VPC. You can use the “EC2 Instance Connect” option to connect to your public EC2 instance.  The reason is that your EKS cluster should be completely private. Though you can create the cluster by executing the command from your Training VM, but you cannot interact with the cluster from your Training VM. Hence, we are using a Public EC2 instance in your VPC.
+3. You should execute these commands from an EC2 instance (Amazon Linux) launched in the public subnet of your VPC. You can use the “EC2 Instance Connect” option to connect to your public EC2 instance.  The reason is that your EKS cluster should be completely private. Though you can create the cluster by executing the command from your Training VM, but you cannot interact with the cluster from your Training VM. Hence, we are using a Public EC2 instance in your VPC.
 
-1. Connect to your Public Instance and execute “aws configure”
-1. Run “aws sts get-caller-identity” and verify that you are using IAM user (use your AWS username for eg:participant-lab-01) 
+4. Connect to your Public Instance and execute “aws configure”
+5. Run “aws sts get-caller-identity” and verify that you are using IAM user (use your AWS username for eg:participant-lab-01) 
 
 ```console
 mkdir eks-lab
@@ -39,12 +39,14 @@ wget https://usaa-aws-resources.s3.amazonaws.com/eks-lab/cluster-fargate-3.yaml
 vi cluster-fargate-3.yaml
 ```
 
-5. Using vi, update the VPC id and Private Subnet IDs & their CIDRs (according to the VPC you have created in your account) in this file and then save it. Be careful about the AZs mentioned in the file. 
+6. Using vi, update the VPC id and Private Subnet IDs & their CIDRs (according to the VPC you have created in your account) in this file and then save it. Be careful about the AZs mentioned in the file. 
 
 <!--
 6. In a new tab, create a NAT Gateway in one of the Public Subnets. Assign Elastic IP to it as well. 
 7. Update the Private Route Table to have a route for this NAT Gateway (for target 0.0.0.0/0). All the routes in the private Route Table should show as ACTIVE. You can update the older 0.0.0.0/0 route itself.
 -->
+
+Note step 7 has been removed...
 
 8. Install kubectl  - [Installing kubectl - Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)  (look for Linux tab)
 9. Install eksctl - [The eksctl command line utility - Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/eksctl.html) (look for Linux tab)
