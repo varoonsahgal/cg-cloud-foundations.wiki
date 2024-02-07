@@ -24,7 +24,7 @@ aws cloudformation create-stack \
   --template-url https://s3.us-west-2.amazonaws.com/amazon-eks/cloudformation/2020-10-29/amazon-eks-vpc-private-subnets.yaml
 ```
 
-3. You should execute these commands from an EC2 instance (Amazon Linux) launched in the public subnet of your VPC. You can use the “EC2 Instance Connect” option to connect to your public EC2 instance.  The reason is that your EKS cluster should be completely private. Though you can create the cluster by executing the command from your Training VM, but you cannot interact with the cluster from your Training VM. Hence, we are using a Public EC2 instance in your VPC.
+3. You should execute these commands from an EC2 instance (Amazon Linux) launched in the public subnet of your VPC that you just created in the last step using CloudFormation. You can use the “EC2 Instance Connect” option to connect to your public EC2 instance.  The reason is that your EKS cluster should be completely private. Though you can create the cluster by executing the command from your Training VM, but you cannot interact with the cluster from your Training VM. Hence, we are using a Public EC2 instance in your VPC.
 
 4. Connect to your Public Instance and execute “aws configure”
 5. Run “aws sts get-caller-identity” and verify that you are using IAM user (use your AWS username for eg:participant-lab-01) 
