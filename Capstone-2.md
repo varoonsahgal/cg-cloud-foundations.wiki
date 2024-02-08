@@ -163,7 +163,7 @@ https://docs.aws.amazon.com/eks/latest/userguide/aws-load-balancer-controller.ht
 
 and 
 
-https://docs.aws.amazon.com/eks/latest/userguide/aws-load-balancer-controller.html
+https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html
 
 With EKS, you will have to setup a load balancer service and in addition to that an ingress which may look something like this in your `ingress.yaml`:
 
