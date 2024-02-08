@@ -6,7 +6,7 @@
 * If you want to use a different application, please feel free - you will have to create the Dockerfile for that...
 
 
-* Please prep a short presentation for Friday as well.  Each member should speak about 4 minutes max.
+* Please prep a short presentation for Friday as well.  Each member should speak about 3-4 minutes max.
 
 * We will start with an existing React application that simply maintains a todo list - see here: https://github.com/neerajk555/react-new-todo.git
 
