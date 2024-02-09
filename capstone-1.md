@@ -164,8 +164,8 @@ resource "aws_ecr_repository" "my_first_ecr_repo" {
 
 **Step 4. Create the AWS ECS Cluster**
 
-* Now, let’s move over to creating the AWS Elastic Container Service(ECS) and click Clusters to create a new cluster for usage. You should see the empty page on the console.
-* Next, add this code to your terraform file and redeploy your infrastructure with `terraform apply`
+* Now, let’s move over to creating the AWS Elastic Container Service(ECS) cluster.
+* For that, add this code to your terraform file and redeploy your infrastructure with `terraform apply`
 ```
 resource "aws_ecs_cluster" "my_cluster" {
   name = "my-cluster" # Naming the cluster
