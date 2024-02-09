@@ -29,9 +29,4 @@ spec:
 * To launch the shell inside our pod use syntax - `kubectl exec -it my-nginx-pod -- /bin/bash`
 * Once inside the pod, try running `curl http://localhost`
 * But, it will complain that curl is not found.
-* So, we can use apt – advanced package tool – which is used to install/remove software on various Linux distros
-* Now, do `apt-get update`
-* Then, run `apt-get install curl` [ say yes 'y' for any prompt that comes up ]
-* Finally, try to `curl localhost` again
-* You should get a response this time w/ the nginx default html!
-* Type “exit” to leave the shell
+* Think: If we wanted to install curl, would this be the right place to do that??
