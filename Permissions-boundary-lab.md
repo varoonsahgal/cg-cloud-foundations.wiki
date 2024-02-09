@@ -16,4 +16,5 @@ Find your new  user on the left then:
 6. Then login again as the new user you created
 7. Try to navigate to a service like S3 that you were able to access before - you will notice that you are no longer able to create a bucket!
     1. Navigate to IAM and you will also see that you have no access to that service either!
-    2. So, the KEY takeaway here is that the permission boundary has effectively limited our access - even though we are part of a group with admin access, the permission boundary has limited that access
+    2. However, you do have access to EC2.
+    3. So, the KEY takeaway here is that the permission boundary has effectively limited our access - even though we are part of a group with admin access, the permission boundary has limited that access
