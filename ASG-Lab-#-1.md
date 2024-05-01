@@ -4,7 +4,7 @@ https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec
 
 For the putty step, you can skip that one and the other optional portion as well in the first lab.  
 
-Then go ahead and execute this lab - again keep all names unique please.  You can use either the EC2 instance created earlier OR the EC2 instance you created via CloudFormation - and then create an AMI from either of these for your launch template:
+Please then run through this lab:
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-auto-scaling/ec2-auto-scaling
 
