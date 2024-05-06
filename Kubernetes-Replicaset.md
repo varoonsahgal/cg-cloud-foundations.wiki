@@ -48,9 +48,9 @@ OR
 ***
 
 
-> `kubectl scale - -replicas= 5 replicaset <replicaset name>`   ## Scale up
+> `kubectl scale --replicas= 5 replicaset <replicaset name>`   ## Scale up
 
-> `kubectl scale - -replicas= 1 replicaset <replicaset name> `  ## Scale down
+> `kubectl scale --replicas= 1 replicaset <replicaset name> `  ## Scale down
 
 * Kubernetes ReplicaSet can automate application lifecycle management for efficiency
 
