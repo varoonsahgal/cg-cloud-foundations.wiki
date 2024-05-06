@@ -14,7 +14,7 @@ You should create a repository with the same contents as this repo here: https:/
 
 Then, go ahead and run through steps 3-7.  Please be sure to give everything unique names (IAM roles, EC2 instances, etc).  Some very important additional notes are here - please read carefully:
 
-In Step 3, part 7 when creating the EC2 instance, instead of selecting create a new security group - choose an existing one - the  `launch-wizard-6` should do the trick.
+In Step 3, part 7 when creating the EC2 instance, give the security group a unique name.
 
 In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github version 2:
 
