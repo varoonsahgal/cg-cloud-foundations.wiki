@@ -37,9 +37,9 @@ spec:
 * You can see that the number of Replica and the running instance of a Pod are the same as the number specified in the manifest file replicas field.
 * An application can also be scaled up or down using the command line which is the second method.
 
-> `kubectl scale - -replicas=5 -f replicaset-app.yaml `  ## Scale up
+> `kubectl scale --replicas=5 -f replicaset-app.yaml `  ## Scale up
 
-> `kubectl scale - -replicas=1 -f replicaset-app.yaml`  ## Scale down
+> `kubectl scale --replicas=1 -f replicaset-app.yaml`  ## Scale down
 
 ***
 
