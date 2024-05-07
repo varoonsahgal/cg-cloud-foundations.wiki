@@ -49,7 +49,7 @@ The second is the instance type.  Note that we are also giving it a tag so that 
 Let's see how to install and apply the Terraform files so that we can create an EC2 resource via Terraform.
 Here are the steps to take:
 
-1. Go ahead and spin up an EC2 instance - you don't need SSH keys as you can simply use EC2 Instance Connect instead of SSH-ing.  On your EC2 instance, configure your credentials for AWS CLI. Execute: 
+1. Go ahead and do this lab in your virtual machine (datacouch)<!--spin up an EC2 instance you don't need SSH keys as you can simply use EC2 Instance Connect instead of SSH-ing.  On your EC2 instance, configure your credentials for AWS CLI. Execute: -->
 
 
 ```console
@@ -64,7 +64,7 @@ Specify json for output format.
 
 Go ahead and execute the following: 
 
-```console
+<!--
 aws sts get-caller-identity
 
 sudo yum install -y yum-utils
@@ -78,6 +78,11 @@ terraform -help
 terraform -install-autocomplete
 
 source ~/.bashrc
+
+-->
+
+```console
+
 
 mkdir tf-lab
 
