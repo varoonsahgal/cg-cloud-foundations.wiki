@@ -58,7 +58,7 @@ Specify the Access Key ID & Secret Access Key from the file you have.
 Specify us-west-2 for region.
 Specify json for output format. 
 ```
-6. Do the necessary setup on the Public EC2 instance to run Terraform code.  
+2. Do the necessary setup to run your Terraform code.  
 
 **Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  Also, you can use an editor like vi or nano from within the EC2 instance.** 
 
