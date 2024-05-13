@@ -1,6 +1,4 @@
-Capstone 2 TF file:
-
-solution file here:
+TF file:
 
 ```
 terraform {
