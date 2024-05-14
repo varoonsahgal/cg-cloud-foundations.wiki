@@ -10,3 +10,20 @@
 - You may want to share the tfstate file in an s3 bucket so that you don't overwrite it when working with each other - to do that you can follow the instructions here: https://github.com/varoonsahgal/tf-fundamentals/tree/main/exercises/04a
 - For name of ECR repo, put in your group # - ie “my-first-ecr-repo-group1”
 - Please be consistent with names, and ensure they are unique
+- You will probably need to install terraform, to do so run these commands:
+
+```
+aws sts get-caller-identity
+
+sudo yum install -y yum-utils
+
+sudo yum-config-manager --add-repo https://rpm.releases.hashicorp.com/AmazonLinux/hashicorp.repo
+
+sudo yum -y install terraform
+
+terraform -help
+
+terraform -install-autocomplete
+
+source ~/.bashrc
+```
