@@ -1,7 +1,7 @@
 - Have one person in your group setup a new Cloud9 environment from scratch and share their screen
 - Then that person can share the cloud9 environment with other people in the group by going to the share option in the top right - you can just add people with their IAM usernames which in our case is just "student-lab-<YOURID>"
 - Name it something unique
-- Select m5.large for the instance type - we will need the larger instance type because cloud9 can run out of memory very quickly
+- Select m5.large for the instance type - we will need the larger instance type because cloud9 can run out of memory very quickly.  Note that you can also increase the size of the EBS volume attached to the Cloud9 instance as well and that should give you more space.  You can restart the Cloud9 instance to pick up the new increased size and use the command `df -k` to view the available space on the Cloud9 instance to validate that the new volume was picked up.
 - Select 1 hour for timeout
 - For network settings select SSH instead of SSM
 - NOTE: You may not have to do this anymore: To disable managed credentials in the cloud9 instance - go to the gear icon and then to AWS Settings -> Credentials
