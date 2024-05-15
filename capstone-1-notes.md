@@ -1,7 +1,7 @@
 - Have one person in your group setup a new Cloud9 environment from scratch and share their screen
 - Then that person can share the cloud9 environment with other people in the group by going to the share option in the top right - you can just add people with their IAM usernames which in our case is just "student-lab-<YOURID>"
 - Name it something unique
-- Select t3.small for the instance type
+- Select m5.large for the instance type - we will need the larger instance type because cloud9 can run out of memory very quickly
 - Select 1 hour for timeout
 - For network settings select SSH instead of SSM
 - NOTE: You may not have to do this anymore: To disable managed credentials in the cloud9 instance - go to the gear icon and then to AWS Settings -> Credentials
