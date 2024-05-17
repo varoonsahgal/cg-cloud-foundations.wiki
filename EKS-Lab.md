@@ -57,7 +57,7 @@ Also, update the cluster name to something unique to your group, and region to u
 Note step 7 has been removed...
 
 8. Install kubectl  - [Installing kubectl - Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)  (look for Linux tab)
-9. Install eksctl - [The eksctl command line utility - Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/eksctl.html) (look for Linux tab)
+9. Install eksctl - [The eksctl command line utility - Amazon EKS](https://eksctl.io/installation/) (look for Linux tab)
 10. Execute this command, keeping the cluster name :
 ```console
 eksctl create cluster -f cluster-fargate-3.yaml
