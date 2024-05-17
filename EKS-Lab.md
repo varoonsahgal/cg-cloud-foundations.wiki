@@ -114,7 +114,7 @@ aws sts get-caller-identity
 
 # you should see the reference to the IAM role related to the created service account.
 
-aws dynamodb list-tables --region us-east-1
+aws dynamodb list-tables --region us-west-2
 ```
 
 You should see the names of DynamoDB tables (which you created in the previous steps). The pod is able to interact with AWS service using the IAM role. 
