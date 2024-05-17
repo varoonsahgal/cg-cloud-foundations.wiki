@@ -13,7 +13,7 @@ Important parts of this lab are:
 
 Here are the steps to take:
 
-1. In this lab, you will create EKS Fargate Cluster & see a pod’s interaction with an AWS service (by using an IAM role). Later on you will deploy an application and expose it via Load Balancer as well.
+1. In this lab, you will create EKS Fargate Cluster & see a pod’s interaction with an AWS service (by using an IAM role). 
 
 2. Run this command to create a VPC in which we will deploy our EKS cluster - this will create a VPC with 2 public subnets and 2 private subnets.  Replace the stack name (`<your-group>`) with your group name:
 
