@@ -17,4 +17,4 @@ Find your new  user on the left then:
 7. Try to navigate to IAM which you were able to access before - you will notice that you are no longer able to do anything in that service!
   
     2. However, you do have access to EC2. This is because the permission boundary still gives you access to that.
-    3. So, the KEY takeaway here is that the permission boundary has effectively limited our access - even though we are part of a group with admin access, the permission boundary has limited that access
+    3. So, the KEY takeaway here is that the permission boundary has effectively limited our access - even though we are part of a group with IAM admin access, the permission boundary has effectively taken away that access and left us with just EC2 full access.
