@@ -1,23 +1,10 @@
 In this lab, we will see how Terraform import works.
 
-First, create a new directory called "tfimport".  Then, create a main.tf file inside that directory - it should look like this
+Edit your main.tf file inside that directory - to add the code below
 
 Be sure to change the tag name of the EC2 instance to something unique for yourself
 
 ```js
-terraform {
-  required_version = ">= 1.0"
-  required_providers {
-    aws = {
-      source  = "hashicorp/aws"
-      version = ">= 2.0.0"
-    }
-  }
-}
-
-provider "aws" {
-  region  = "us-west-2"
-}
 
 resource "aws_instance" "vs-terraform-instance" {
   ami="ami-05271c3476a27e1a6"
