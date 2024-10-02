@@ -2,7 +2,7 @@ Execute this lab - please keep all names unique - please do not delete the EC2 i
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux
 
-<! --
+<!--
 For the putty step, you can skip that one and the other optional portion as well in the first lab.  
 
 Please then run through this lab:
