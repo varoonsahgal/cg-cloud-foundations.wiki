@@ -11,6 +11,9 @@ Please run through this lab:
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-auto-scaling/ec2-auto-scaling
 
+When you get to Creating a Launch Template step, and it asks you to select a key pair: “c. Key pair (Login): Select the Key Pair you created in the first lab, it is most likely call [Your Initials]-KeyPair” - you can just proceed without a key pair instead of doing what it says there…
+
+
 
 Diagrams explaining what we did:
 
