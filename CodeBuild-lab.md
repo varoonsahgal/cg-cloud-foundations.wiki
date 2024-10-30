@@ -2,7 +2,7 @@ First, please delete any S3 buckets that you are not using.  We have a limit of 
 
 Then, execute the tutorial available at:
 
-https://docs.aws.amazon.com/codebuild/latest/userguide/getting-started.html
+https://docs.aws.amazon.com/codebuild/latest/userguide/getting-started-overview.html#getting-started
 
 Some notes:
 
