@@ -16,7 +16,7 @@ Then, go ahead and run through steps 3-7.  Please be sure to give everything uni
 
 In Step 3, part 7 when creating the EC2 instance, give the security group a unique name.
 
-In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github version 2:
+In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github via OAuth app:
 
 - Make sure that you are logged into Github
 - Then click on the button that says "Connect to Github"
