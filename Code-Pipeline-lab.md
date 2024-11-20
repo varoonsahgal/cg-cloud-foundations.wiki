@@ -6,7 +6,7 @@ Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you
 
 Please create a new public Github account if you do not already have one by going to github.com
 
-<! --
+<!--
 Instructions on setting up a personal access token for Github: https://docs.github.com/en/enterprise-server@3.9/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
  -->
 
