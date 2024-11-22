@@ -1,7 +1,7 @@
 # Overview
 We will take the Apache httpd Docker image and deploy it to ECS.
 
-You can pull it to your VM if you don't already have it via `docker pull httpd`.  Then in the instructions below where we ask you to tag the image with the URI - use the httpd image you just pulled.
+You can pull it to your VM if you don't already have it via `docker pull httpd`.  Feel free to use wordpress if you like. Then in the instructions below where we ask you to tag the image with the URI - use the httpd image you just pulled.
 
 
 # Creating a private repository:
@@ -31,7 +31,7 @@ To tell Docker where to save our container image, we can tag it with the URI we 
 Enter the following command into your CLI to tag your container image with our private ECR repository's URI (replace with the URI we just acquired):
 
 ```code
-docker tag myimage <URI>
+docker tag httpd <URI>
 ```
 
 Now that we've tagged our image with it's ultimate destination, we need to give the Docker CLI tool limited access to our AWS account so that it can write our image to our repository.
