@@ -39,10 +39,10 @@ Now that we've tagged our image with it's ultimate destination, we need to give 
 We can do so with the following command:
 
 ```
-aws ecr get-login-password --region us-west-2 | docker login --username AWS --password-stdin <REGISTRY_URI>
+aws ecr get-login-password --region us-west-2 | docker login --username AWS --password-stdin <URI>
 ```
 
-Take note of the two fields we need to replace in the above command. We need to specify the region our ECR Repository is located in - `us-west-2`, and we need to replace <REGISTRY_URI> up to the last slash - for example -  `962804699607.dkr.ecr.us-west-2.amazonaws.com/varoon-ecr-repository` (please do not use that).
+Take note of the two fields we need to replace in the above command. We need to specify the region our ECR Repository is located in - `us-west-2`, and we need to replace <URI> up to the last slash - for example -  `962804699607.dkr.ecr.us-west-2.amazonaws.com/varoon-ecr-repository` (please do not use that).
 
 
 If you entered the right parameters, you should see Login Succeeded in your terminal.
