@@ -431,7 +431,7 @@ resource "aws_security_group" "service_security_group" {
 
 * We have successfully migrated our local React Web Todo application on the AWS ECS Services using the Terraform as Infrastructure as Code tool. 
 
-**BONUS Milestone:** _If you have successfully executed this project using Docker and Terraform scripts - try deploying this application using AWS Console -UI. Understand the challenges. Makes notes for the final presentation Deck - on the pro's and con's of the 2 different process! **_
+**BONUS Milestone:** _If you have successfully executed this project using Docker and Terraform scripts - try deploying this application using just the AWS Console -UI. Pay attention to the differences between using Terraform versus using the AWS Console. **_
 
 ### The complete main.tf file for the end-to-end terraform infrastructure creation script 
 
