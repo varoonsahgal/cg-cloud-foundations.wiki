@@ -11,7 +11,7 @@ Make sure to provide unique name to every resource - feel free to edit the confi
 
 ### Overview and Steps To be Followed
 
-> Note that Node.js and Terraform should both come pre-installed in Cloud9 so you should not need to install these things (but just in case you do we left the instructions here)
+> Note that Node.js should both come pre-installed in Cloud9 so you should NOT need to install these things (but just in case you do we left the instructions here as things often change in AWS)
 * Next, install nodejs on your cloud9 instance by running the following command:
 
 <!--- 
