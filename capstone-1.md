@@ -11,6 +11,18 @@ Make sure to provide unique name to every resource - feel free to edit the confi
 
 ### Overview and Steps To be Followed
 
+* First off, have ONE person create a cloud9 instance via the console - give it a unique name, select "new EC2", then select m5.large for instance type:
+
+<img width="984" alt="Screenshot 2024-12-09 at 10 36 38 AM" src="https://github.com/user-attachments/assets/5ce83402-4e55-484e-bfbb-1334951a9518">
+
+* Next, select the same settings that you see here:
+<img width="988" alt="Screenshot 2024-12-09 at 10 37 33 AM" src="https://github.com/user-attachments/assets/2bd03eea-267e-40c8-986c-981776997f53">
+
+
+* Finally, you will have to SHARE the cloud9 instance with other members in your group. To do that, go to share in the top right once you spin up the Cloud9, and then where it says Invite Members you can add other people in your group by their AWS usernames:
+
+<img width="696" alt="Screenshot 2024-12-09 at 10 39 28 AM" src="https://github.com/user-attachments/assets/c055bad4-e976-43ba-b3d2-c4ba80821231">
+
 > Note that Node.js should both come pre-installed in Cloud9 so you should NOT need to install these things (but just in case you do we left the instructions here as things often change in AWS)
 * Next, install nodejs on your cloud9 instance by running the following command:
 
@@ -48,12 +60,14 @@ nvm use 16
 * Test that Node.js is installed and running correctly by typing the following at the command line. 
 `node -e "console.log('Running Node.js ' + process.version)"`
 
+<!--
 * Reboot your instance using the console.
 * Once your instance is up and running - SSH into the machine and run - `sudo service docker start`
 * Verify that the ec2-user can run Docker commands without sudo - `docker info `
 * _In some cases, you may need to reboot your instance to provide permissions for the ec2-user to access the Docker daemon. Try rebooting your instance if you see the following error "Cannot connect to the Docker daemon. Is the docker daemon running on this host?" _
+-->
 
-* Next, install Terrform on your cloud9 instance by running the following command:
+* Next, install Terraform on your cloud9 instance by running the following command:
 ```
 sudo yum install -y yum-utils
 sudo yum-config-manager --add-repo https://rpm.releases.hashicorp.com/AmazonLinux/hashicorp.repo
@@ -66,7 +80,7 @@ sudo yum -y install terraform
 We would be following the steps as mentioned below in order so that we would be able to replicate the same scenario on your local instance with the complete application deployed on AWS instance:
 
 * Git Clone the React Application Repository.
-* Dockerise the React based web application.
+* Dockerize the React based web application.
 * Create an image repository on AWS ECR and push the image.
 * Create an AWS ECS cluster.
 * Create an AWS ECS task.
@@ -116,6 +130,8 @@ EXPOSE 3000
 # start app
 CMD ["npm", "start"]
 ```
+
+* Note that you could also build and run the Docker image on your `https://labs.datacouch.io/pluralsight/#/` VM in order to actually see the application (using docker build and then docker run -p ...)  - which of course is different than the Cloud9 machine.
 
 **Step 3. Push the React App to AWS ECR**
 
