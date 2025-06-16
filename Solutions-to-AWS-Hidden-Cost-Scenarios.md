@@ -7,6 +7,8 @@
 **Scenario:**  
 An app stores log files with thousands of PUTs per day and transitions them to Glacier, incurring high request and transition fees.
 
+Note: an "S3 PUT" refers to the PUT Object operation, which is used to upload a new object or replace an existing one in an S3 bucket. Essentially, it's the fundamental method for adding data to your S3 storage
+
 **💡 Solution:**  
 - **Batch uploads** into larger files to reduce PUT request volume.
 - **Use S3 Intelligent-Tiering**, which automates storage class transitions without lifecycle transition fees.
