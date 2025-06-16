@@ -28,6 +28,10 @@ User forgets to delete EBS volumes and Elastic IPs after terminating EC2 instanc
 - **Set up EBS Snapshots + Lifecycle policies** to prune unused volumes.
 - Use **AWS Trusted Advisor** or **Cost Explorer** to identify idle volumes and unused Elastic IPs.
 
+Trusted Advisor: https://aws.amazon.com/premiumsupport/technology/trusted-advisor/
+
+Also read here: https://github.com/varoonsahgal/cg-cloud-foundations/wiki/EC2-egress-charges
+
 ---
 
 ### 🔹 Service: Amazon RDS
