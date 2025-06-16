@@ -9,8 +9,10 @@ An app stores log files with thousands of PUTs per day and transitions them to G
 
 Note: an "S3 PUT" refers to the PUT Object operation, which is used to upload a new object or replace an existing one in an S3 bucket. Essentially, it's the fundamental method for adding data to your S3 storage
 
+Also note: you would only transition objects to colder (cheaper) storage classes like S3 Glacier or S3 Glacier Deep Archive if they are rarely or never accessed, but still need to be retained for compliance, legal, or archival reasons.
+
 **💡 Solution:**  
-- **Batch uploads** into larger files to reduce PUT request volume.
+- **Batch uploads** into larger files to reduce PUT request volume.  The maximum size of a single PUT request is 5 GB...
 - **Use S3 Intelligent-Tiering**, which automates storage class transitions without lifecycle transition fees.
 - **Monitor and optimize object lifecycle rules** to avoid unnecessary transitions.
 
