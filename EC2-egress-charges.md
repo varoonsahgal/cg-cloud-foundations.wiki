@@ -147,4 +147,4 @@ Internal (same AZ/VPC) | Negligible (controlled infra)
 
 
 <hr>
-<p>Let me know if you'd like a student-friendly slide or exercise based on this!</p></body></html>
+</body></html>
