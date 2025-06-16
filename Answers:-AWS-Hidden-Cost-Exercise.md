@@ -6,7 +6,7 @@
 
 - **Obvious Cost:** $0.023/GB/month for S3 Standard storage
 - **Hidden Cost #1:** PUT, GET, and LIST request charges (e.g., $0.005 per 1,000 PUTs)
-- **Hidden Cost #2:** Lifecycle transitions and early deletion fees for Glacier/Deep Archive ( ex - minimum 90-day storage duration).
+- **Hidden Cost #2:** Lifecycle transitions and early deletion fees for Glacier/Deep Archive (example - minimum 90-day storage duration).
 
 **Scenario:**  
 An app storing log files writes thousands of new files daily and transitions them to Glacier. The request and transition fees end up higher than the storage cost itself.
