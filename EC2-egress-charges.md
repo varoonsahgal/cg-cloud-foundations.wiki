@@ -86,4 +86,65 @@ Data to CloudFront | Free (if in the same region)
 </li>
 </ul>
 <hr>
-<p>Let me know if you'd like this in exercise format or need a pricing breakdown across other services like S3 or Lambda!</p></body></html>
+
+
+
+<h2>💡 Why AWS Charges for Egress but Not Ingress</h2>
+<h3>1. 🧾 <strong>Outbound traffic costs AWS more</strong></h3>
+<ul>
+<li>
+<p><strong>Egress = Data leaves AWS’s network</strong> and travels over the <strong>public Internet</strong> or <strong>peering networks</strong>.</p>
+</li>
+<li>
+<p>This uses <strong>paid transit links</strong>, <strong>CDN interconnects</strong>, or <strong>ISP peering</strong>, which <strong>AWS has to pay for</strong>.</p>
+</li>
+<li>
+<p>Ingress (data coming in) is <strong>less costly</strong> because:</p>
+<ul>
+<li>
+<p>Incoming traffic is often initiated by the customer.</p>
+</li>
+<li>
+<p>ISPs and partners often deliver it <strong>"for free" or at low cost</strong> to AWS (due to peering agreements).</p>
+</li>
+</ul>
+</li>
+</ul>
+<h3>2. ⚖️ <strong>Economic and pricing strategy</strong></h3>
+<ul>
+<li>
+<p>Free ingress encourages <strong>customers to upload more data into AWS</strong> (e.g., for backups, ingestion pipelines, ML training).</p>
+</li>
+<li>
+<p>Charging for egress discourages <strong>massive downloads</strong>, which are costlier and potentially abusive (e.g., CDN abuse, scraper bots).</p>
+</li>
+<li>
+<p>It creates <strong>lock-in incentives</strong>: once your data is in AWS, <strong>it's costly to move it out</strong>, which reduces churn.</p>
+</li>
+</ul>
+<h3>3. 🌐 <strong>Tier-1 network bandwidth isn’t free</strong></h3>
+<ul>
+<li>
+<p>AWS connects to global ISPs and data centers via <strong>transit providers</strong> (e.g., Level 3, Tata, NTT, etc.).</p>
+</li>
+<li>
+<p>These providers charge AWS for high-volume outbound traffic — <strong>especially across regions or continents</strong>.</p>
+</li>
+<li>
+<p>Outbound data to end users or other clouds incurs <strong>real per-GB costs</strong>, which AWS passes on to customers.</p>
+</li>
+</ul>
+<hr>
+<h2>💰 What Does Egress Cost AWS?</h2>
+<p>AWS doesn't publish exact costs, but estimates and industry insights suggest:</p>
+
+Item | Est. Cost to AWS (Per GB)
+-- | --
+Inter-region bandwidth (backbone) | ~$0.01 – $0.02
+Transit to public Internet | ~$0.02 – $0.05
+Peering and IX traffic | Often lower, but not free
+Internal (same AZ/VPC) | Negligible (controlled infra)
+
+
+<hr>
+<p>Let me know if you'd like a student-friendly slide or exercise based on this!</p></body></html>
