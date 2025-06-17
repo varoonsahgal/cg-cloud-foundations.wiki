@@ -24,16 +24,10 @@ _And here are the steps to follow to complete the lab:_
 6. Under instance type, leave the default alone, so it looks like this:
 <img width="856" alt="Screen Shot 2023-02-20 at 9 27 00 PM" src="https://user-images.githubusercontent.com/25653204/220232018-b2d0ec31-05f0-4c7a-865e-8441b6f24ac0.png">
 
-7. Under key pair login, go ahead and select "Proceed without a key pair"
+7. Under key pair login, go ahead and select "Proceed without a key pair":
 
-<! --
-put in "put your name here key pair" - so "Andrew Smith key pair" for example.  The key pair is how we connect to our EC2 instance.  We do not want to let just anyone connect to anyone's EC2 instance, so think of the key pair like house keys for your EC2 instance:
+<img width="860" alt="Screenshot 2025-06-17 at 7 19 41 PM" src="https://github.com/user-attachments/assets/0d2388a4-a774-41cd-87e6-b2ca1ceea8c6" />
 
-<img width="864" alt="Screen Shot 2023-02-20 at 9 31 36 PM" src="https://user-images.githubusercontent.com/25653204/220232565-7a3f8a55-b4da-4902-b237-9eb5b0ec1f84.png">
-
-The key should go into your Downloads folder on your participant virtual machine.
-
--->
 
 
 8. Under Network Settings, go ahead and "select existing security group" and then choose the security group that says default.
