@@ -57,21 +57,16 @@ _And here are the steps to follow to complete the lab:_
 
 14. Go ahead and click on the Connect button
 
-15. Then click on the SSH Client tab: 
+15. Then click on the EC2 Instance Connect tab: 
 
-<img width="889" alt="Screen Shot 2023-02-21 at 7 51 48 AM" src="https://user-images.githubusercontent.com/25653204/220349498-3d7988ea-1c0a-4bc9-9fab-03d3baab677a.png">
+<img width="1000" alt="Screenshot 2025-06-17 at 7 29 07 PM" src="https://github.com/user-attachments/assets/4e06b563-ef41-4e6e-a03a-4230f0fffc94" />
 
+Then hit the Connect button.
 
-16. From your participant machine, open up a terminal instance, then go into the directory where your key was downloaded by typing "cd ~/Downloads"
+16.  Once connected you should see something like this:
 
-17.  Then, run the chmod command that it tells you to run in step 3 - note that your command will look slightly different since the name of your file is different:
+<img width="870" alt="Screenshot 2025-06-17 at 7 46 59 PM" src="https://github.com/user-attachments/assets/e590431e-2cca-4f03-9762-706ff3f51e40" />
 
-
-<img width="859" alt="Screen Shot 2023-02-21 at 7 56 18 AM" src="https://user-images.githubusercontent.com/25653204/220350497-427f8812-03c9-402e-bae9-544cc6ad4e46.png">
-
-18.  Now, run the command under where it says Example - note that it's easy to copy and paste the command into your terminal window by simply selecting the icon with 2 boxes:
-
-<img width="854" alt="Screen Shot 2023-02-21 at 7 57 20 AM" src="https://user-images.githubusercontent.com/25653204/220350717-559531c3-5a65-4858-9244-0cffb674327a.png">
 
 19. Now that you are connected to the EC2 instance, we are going to install a web server called Apache.  The web server uses packages called httpd, so we will run these commands one by one in your terminal:
 
