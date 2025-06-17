@@ -67,6 +67,8 @@ Then hit the Connect button.
 
 <img width="870" alt="Screenshot 2025-06-17 at 7 46 59 PM" src="https://github.com/user-attachments/assets/e590431e-2cca-4f03-9762-706ff3f51e40" />
 
+Note that there are no steps 17-19...
+
 
 19. Now that you are connected to the EC2 instance, we are going to install a web server called Apache.  The web server uses packages called httpd, so we will run these commands one by one in your terminal:
 
