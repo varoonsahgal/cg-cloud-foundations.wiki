@@ -16,7 +16,7 @@ _And here are the steps to follow to complete the lab:_
 
 <img width="914" alt="Screen Shot 2023-02-20 at 9 24 36 PM" src="https://user-images.githubusercontent.com/25653204/220231682-2bcbc94d-750b-44be-9030-21d5f01acf04.png">
 
-5. Under "Application and OS Images (Amazon Machine Image)", leave the defaults alone - so it should look something like this (with Amazon Linux and the Amazon Linux 2 AMI selected):
+5. Under "Application and OS Images (Amazon Machine Image)", leave the defaults alone - so it should look something like this (it might say Amazon Linux 2023 which is fine to select as well):
 
 <img width="841" alt="Screen Shot 2023-02-20 at 9 25 47 PM" src="https://user-images.githubusercontent.com/25653204/220231853-7fc9c415-d174-45d0-a472-e973a5536240.png">
 
