@@ -130,7 +130,7 @@ Then, click on the AMI ID and then the Launch instance from AMI button on the to
 
 <img width="825" alt="Screen Shot 2023-02-21 at 9 17 27 AM" src="https://user-images.githubusercontent.com/25653204/220369829-9a289367-22c1-4139-b3fd-7252195f4ec3.png">
 
-28.  Again, in network settings check the boxes for allow https traffic from the internet and http traffic from the internet:
+28.  Be sure to select the default security group here (not like what you see in the screenshot below).  Again, in network settings check the boxes for allow https traffic from the internet and http traffic from the internet:
 <img width="813" alt="Screen Shot 2023-02-21 at 9 18 57 AM" src="https://user-images.githubusercontent.com/25653204/220370180-99e72248-e0e3-4a79-867e-3613e8aeb05b.png">
 
 
