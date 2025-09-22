@@ -1,4 +1,4 @@
-Please ensure that you are doing all of these steps in the us-west-2 region
+Please ensure that you are doing all of these steps in the **us-west-2** region.  Please be sure to use unique names for things since we are sharing an AWS account and do not want naming conflicts.
 
 _Here's a high level summary of what we want to accomplish with this lab:_
 
