@@ -22,7 +22,8 @@ _And here are the steps to follow to complete the lab:_
 
 
 6. Under instance type, leave the default alone, so it looks like this:
-<img width="856" alt="Screen Shot 2023-02-20 at 9 27 00 PM" src="https://user-images.githubusercontent.com/25653204/220232018-b2d0ec31-05f0-4c7a-865e-8441b6f24ac0.png">
+<img width="878" height="282" alt="Screenshot 2025-09-22 at 8 39 52 AM" src="https://github.com/user-attachments/assets/88b9ee40-1cf7-4e6e-aab6-b110c71183b8" />
+
 
 7. Under key pair login, go ahead and select "Proceed without a key pair":
 
@@ -86,10 +87,17 @@ sudo service httpd start
 21. Navigate back to your EC2 instance and you should see: 
 <img width="1452" alt="Screen Shot 2023-02-21 at 8 06 25 AM" src="https://user-images.githubusercontent.com/25653204/220352995-3ab6bdef-ac55-452f-b066-b3fb07215604.png">
 
-On the bottom left where it says `Auto-assigned IP address` select that and paste it into the browser window.  You should then see this page - which is the Apache(httpd) web server that we installed on the machine:
+On the bottom left where it says `Auto-assigned IP address` select that and paste it into the browser window.  Be sure to get rid of the https and use http instead in the browser.
+
+ You should then see this page - which is the Apache(httpd) web server that we installed on the machine:
 
 
 <img width="1423" alt="Screen Shot 2023-02-21 at 8 07 25 AM" src="https://user-images.githubusercontent.com/25653204/220353148-346f4e6e-0e33-40ee-b64a-2c13afe27ad7.png">
+
+Note that you may see this page instead.
+
+<img width="318" height="102" alt="Screenshot 2025-09-22 at 8 51 22 AM" src="https://github.com/user-attachments/assets/dca230bd-e6fa-4f5c-a6e7-450a29a78560" />
+
 
 22. Stop this instance by going to Instance state -> Stop instance 
 
