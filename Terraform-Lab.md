@@ -3,7 +3,7 @@ Here's an overview of the lab:
 
 <img width="588" alt="Screen Shot 2023-01-09 at 1 32 33 AM" src="https://user-images.githubusercontent.com/25653204/211251969-7fa5c3a7-f0d4-4f94-8059-72cec766e262.png">
 
-## Part 1 - Install Terraform and Create Resources on AWS
+## Part 1 - Create Resources on AWS
 
 Our goal is to create an EC2 instance using Terraform to see how IaC with Terraform works.
 
@@ -49,7 +49,7 @@ The second is the instance type.  Note that we are also giving it a tag so that 
 Let's see how to install and apply the Terraform files so that we can create an EC2 resource via Terraform.
 Here are the steps to take:
 
-1. Go ahead and do this lab in your virtual machine (datacouch)<!--spin up an EC2 instance you don't need SSH keys as you can simply use EC2 Instance Connect instead of SSH-ing.  On your EC2 instance, configure your credentials for AWS CLI. Execute: -->
+1. Go ahead and do this lab in your virtual machine (datacouch) - you probably have already done this step on the first day of class<!--spin up an EC2 instance you don't need SSH keys as you can simply use EC2 Instance Connect instead of SSH-ing.  On your EC2 instance, configure your credentials for AWS CLI. Execute: -->
 
 
 ```console
@@ -60,7 +60,10 @@ Specify json for output format.
 ```
 2. Do the necessary setup to run your Terraform code.  
 
-**Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  Also, you can use an editor like vi or nano from within the EC2 instance.** 
+**Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  
+
+
+You MIGHT run into an error with subnets.  To fix that one, you can add a subnet id to the resource - you can add this section `subnet_id   = <replace with actual subnet-id` Also, you can use the VSCode editor in your datacouch machine.** 
 
 Go ahead and execute the following: 
 
