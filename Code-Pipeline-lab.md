@@ -12,6 +12,9 @@ Instructions on setting up a personal access token for Github: https://docs.gith
 
 You should create a repository with the same contents as this repo here: https://github.com/varoonsahgal/sample-aws-ap
 
+To do so, go here inside a VM, using your personal Github account: https://github.com/new/import
+
+
 Then, go ahead and run through steps 3-7.  Please be sure to give everything unique names (IAM roles, EC2 instances, etc).  Some very important additional notes are here - please read carefully:
 
 In Step 3, part 7 when creating the EC2 instance, give the security group a unique name by clicking on edit in the network settings in the create EC2 page.
