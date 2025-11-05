@@ -13,7 +13,6 @@ Then restart fresh with a newer Kubernetes version:
 ```
 minikube start --driver=docker --kubernetes-version=v1.30.0
 ```
-Note that if this is your first time using Kubernetes on the VM, please run the command `minikube start` in order to start up Minikube, which is the software that we use to make it possible and easier to run Kubernetes locally within the virtual machines.
 
 # Kubernetes Create a Pod 
 
