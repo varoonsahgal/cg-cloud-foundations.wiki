@@ -2,16 +2,8 @@
 Run these 2 commands: 
 
 ```
-minikube delete --all --purge
-sudo rm -rf ~/.minikube ~/.kube
-```
-
-put in `password` for the password
-
-Then restart fresh with a newer Kubernetes version:
-
-```
-minikube start --driver=docker --kubernetes-version=v1.30.0
+minikube delete
+minikube start
 ```
 
 # Kubernetes Create a Pod 
