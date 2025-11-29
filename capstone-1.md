@@ -1,6 +1,6 @@
 ### Deploying Dockerised React Application on AWS ECS using Terraform
 
-In this project, we would be working on a pre-developed React Application, which can be easily cloned from [GitHub Repo](https://github.com/neerajk555/to-do-things) and deploy the web application in the containers using the AWS Elastic Container Service(ECS) using the Terraform as an Infrastructure as Code tool.
+In this project, we would be working on a pre-developed React Application, which can be easily cloned from this [GitHub Repo](https://github.com/neerajk555/to-do-things) and then deploy the web application into containers using the AWS Elastic Container Service(ECS) while also using the Terraform as an Infrastructure as Code tool.
 
 > Quick Note regarding pulls of Docker images: For anonymous users, the rate limit is set to 100 pulls per 6 hours per IP address. For authenticated users, it's 200 pulls per 6 hour period. Users with a paid Docker subscription get up to 5000 pulls per day. If you require a higher number of pulls, you can also purchase an Enhanced Service Account add-on - which of course you do not need to do for this class. [Download rate limit](https://docs.docker.com/docker-hub/download-rate-limit/#:~:text=For%20anonymous%20users%2C%20the%20rate,Enhanced%20Service%20Account%20add%2Don.) 
 > Feel free to use the ECR Market Place if you run into an issue with pull rate exceeded from Docker hub - public.ecr.aws/docker/library/node:16.18.1-alpine 
