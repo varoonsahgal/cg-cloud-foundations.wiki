@@ -23,7 +23,11 @@ Make sure to provide unique name to every resource - feel free to edit the confi
 
 <img width="696" alt="Screenshot 2024-12-09 at 10 39 28 AM" src="https://github.com/user-attachments/assets/c055bad4-e976-43ba-b3d2-c4ba80821231">
 
-> Note that Node.js should both come pre-installed in Cloud9 so you should NOT need to install these things (but just in case you do we left the instructions here as things often change in AWS)
+
+
+> Note that Node.js should both come pre-installed in Cloud9, which you can validate by running node -v, so you should NOT need to install these things (but just in case you do we left the instructions here as things often change in AWS).  Newer versions of node that come by default with Cloud9 should be fine (like version 22)
+
+
 * Next, install nodejs on your cloud9 instance by running the following command:
 
 <!--- 
