@@ -198,7 +198,6 @@ kubectl apply -f ingress.yaml
 
 # Presentation guidelines
 
-Please read here: https://github.com/neerajk555/CloudFoundation/wiki/Presentation-Guidelines
 
 # Overview Diagram
 
